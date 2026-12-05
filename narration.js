@@ -51,7 +51,7 @@ function narrate(B,H,A,opts){
   const hits=st.filter(r=>r.hit),near=st.filter(r=>!r.hit&&r.dist<6).sort((x,y)=>x.dist-y.dist);
   const mv=st.filter(r=>r.c!=null).sort((x,y)=>y.c-x.c);
   if(st.length)S.push({id:"aktien",scr:"L",rows:st,t:"Aktien und Limits",k:hits.length+" im Kaufbereich · "+near.length+" knapp davor",
-    say:`Und ${L} die Aktien. `+(mv.length>1?`Am stärksten war ${mv[0].a.n} mit ${sayP(mv[0].c)}, ${mv[mv.length-1].a.n} am schwächsten mit ${sayP(mv[mv.length-1].c)}. `:"")+
+    say:`Und ${L} die Aktien. `+(mv.length>1?(mv[0].c<0?`Alle im Minus. Am wenigsten verloren hat ${mv[0].a.n} mit ${sayP(mv[0].c)}, am meisten ${mv[mv.length-1].a.n} mit ${sayP(mv[mv.length-1].c)}. `:`Am stärksten war ${mv[0].a.n} mit ${sayP(mv[0].c)}, ${mv[mv.length-1].a.n} am schwächsten mit ${sayP(mv[mv.length-1].c)}. `):"")+
       (hits.length?`Im Kaufbereich sind: ${hits.map(r=>r.a.n).join(", ")}. `:"")+
       (near.length?`Knapp davor: ${near.map(r=>r.a.n+" mit "+fmt(r.dist,1)+" Prozent Abstand").join(", ")}.`:(hits.length?"":"Noch kein Limit in Reichweite. Geduld zahlt sich hier aus."))});
   const rv=B.review;
