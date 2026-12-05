@@ -131,6 +131,7 @@ ul.news{margin:0;padding-left:18px}
   <div class="ctl">
     <button class="b main" id="play" type="button">Briefing abspielen</button>
     <button class="b" id="stop" type="button">Stopp</button>
+    <label>Stimme <select id="voice" style="max-width:200px"><option value="">automatisch</option></select></label>
     <label>Tempo <select id="rate"><option value="0.9">langsam</option><option value="1" selected>normal</option><option value="1.15">zügig</option></select></label>
     <span class="note" id="voiceinfo"></span>
   </div>
@@ -347,7 +348,7 @@ async function play(){
     try{await tts.speak(SC.map((s,i)=>({text:s.say,id:"s"+i,language:"de"})),{rate})}catch(e){if(id===run&&e&&e.code&&e.code!=="viewer_stopped"){$("voiceinfo").textContent="Stimme gerade nicht verfügbar ("+e.code+"). Die Bilder laufen trotzdem.";if(!heard){clearTimeout(fallback);timed(0,id);return}}}
     finally{clearTimeout(fallback);if(typeof off==="function")off()}
     if(id===run&&heard)setSpeak(false);return}
-  if("speechSynthesis" in window){speechSynthesis.cancel();watch();const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.startsWith("de"));
+  if("speechSynthesis" in window){speechSynthesis.cancel();watch();const v=pickVoice();
     SC.forEach((s,i)=>{const u=new SpeechSynthesisUtterance(s.say);u.lang="de-DE";u.rate=rate;if(v)u.voice=v;u.onstart=()=>{if(id!==run)return;if(!heard){heard=true;clearTimeout(fallback);clearTimeout(timer)}show(i)};if(i===SC.length-1){u.onend=()=>{if(id===run&&heard)setSpeak(false)}}speechSynthesis.speak(u)});return}
   noSound();timed(0,id);
 }
@@ -368,6 +369,17 @@ $("savehold").addEventListener("click",async()=>{const it={};document.querySelec
 render();
 /* App-Version: Daten aus data.json, eigene Einträge auf diesem Gerät */
 const LS={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+/* Stimmen: beste deutsche Stimme bevorzugen */
+const score=v=>{const n=(v.name+" "+(v.voiceURI||"")).toLowerCase();let s=0;
+  if(/premium/.test(n))s+=50;if(/enhanced|erweitert|neural|natural|online/.test(n))s+=30;
+  if(/siri/.test(n))s+=20;if(/anna|petra|helena|martin|markus|yannick|viktor|katja|conrad|amala|seraphina|florian/.test(n))s+=5;
+  if(/compact|eloquence|grandma|grandpa|oma|opa|rocko|shelley|flo|reed|sandy|eddy/.test(n))s-=40;if((v.lang||"").toLowerCase()==="de-de")s+=3;return s};
+function deVoices(){return ("speechSynthesis" in window?speechSynthesis.getVoices():[]).filter(v=>(v.lang||"").toLowerCase().startsWith("de")).sort((a,b)=>score(b)-score(a))}
+function fillVoices(){const vs=deVoices(),sel=$("voice"),keep=LS.get("voice","");if(!vs.length)return;
+  sel.innerHTML='<option value="">automatisch</option>'+vs.map(v=>`<option value="${esc(v.voiceURI||v.name)}">${esc(v.name.replace(/\s*\(.*?\)\s*/g," ").trim())}${score(v)>=30?" ★":""}</option>`).join("");sel.value=keep}
+function pickVoice(){const vs=deVoices(),want=$("voice").value;return vs.find(v=>(v.voiceURI||v.name)===want)||vs[0]||null}
+if("speechSynthesis" in window){fillVoices();speechSynthesis.onvoiceschanged=fillVoices;setTimeout(fillVoices,800)}
+$("voice").addEventListener("change",()=>{LS.set("voice",$("voice").value);if(!speaking&&"speechSynthesis" in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance("Hallo Mayo, so klinge ich.");u.lang="de-DE";const v=pickVoice();if(v)u.voice=v;speechSynthesis.speak(u)}});
 H=LS.get("holdings",H);A=LS.get("agenda",A);
 save=async(path,data)=>{LS.set(path.startsWith("agenda")?"agenda":"holdings",path.startsWith("agenda")?data.list:data);return true};
 $("voiceinfo").textContent="speechSynthesis" in window?"iPhone-Stimme bereit. Lautlos-Schalter aus?":"";
