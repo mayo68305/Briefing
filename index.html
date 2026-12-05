@@ -220,26 +220,33 @@ new IntersectionObserver(es=>{$("mini").classList.toggle("on",!es[0].isIntersect
 function setSpeak(on,label){speaking=on;document.body.classList.toggle("talking",on);$("state").textContent=on?(label||"spricht"):"bereit";$("play").textContent=on?"■ Stopp":"▶ Briefing";chips()}
 
 /* ---------- Stimme ---------- */
-const score=v=>{const n=(v.name+" "+(v.voiceURI||"")).toLowerCase();let s=0;if(/premium/.test(n))s+=50;if(/enhanced|erweitert|neural|natural|online/.test(n))s+=30;if(/siri/.test(n))s+=20;if(/anna|petra|helena|martin|markus|yannick|viktor|katja|conrad|amala|seraphina|florian/.test(n))s+=5;if(/compact|eloquence|grandma|grandpa|rocko|shelley|flo|reed|sandy|eddy/.test(n))s-=40;return s};
+const score=v=>{const n=(v.name+" "+(v.voiceURI||"")).toLowerCase();let s=0;if(/premium/.test(n))s+=50;if(/enhanced|erweitert|neural|natural|online/.test(n))s+=30;if(/anna|petra|helena|martin|markus|yannick|viktor|katja|conrad|amala|seraphina|florian/.test(n))s+=5;if(/compact|eloquence|grandma|grandpa|rocko|shelley|flo|reed|sandy|eddy/.test(n))s-=40;return s};
 const deVoices=()=>("speechSynthesis" in window?speechSynthesis.getVoices():[]).filter(v=>(v.lang||"").toLowerCase().startsWith("de")).sort((a,b)=>score(b)-score(a));
 function fillVoices(){const vs=deVoices(),sel=$("voice"),keep=LS.get("voice","");if(!vs.length)return;sel.innerHTML='<option value="">automatisch</option>'+vs.map(v=>`<option value="${esc(v.voiceURI||v.name)}">${esc(v.name.replace(/\s*\(.*?\)\s*/g," ").trim())}${score(v)>=30?" ★":""}</option>`).join("");sel.value=keep}
-const pickVoice=()=>{const vs=deVoices(),w=$("voice").value;return vs.find(v=>(v.voiceURI||v.name)===w)||vs[0]||null};
+const pickVoice=()=>{const vs=deVoices(),w=$("voice").value;if(w)return vs.find(v=>(v.voiceURI||v.name)===w)||null;return vs.find(v=>score(v)>=30)||null};
 if("speechSynthesis" in window){fillVoices();speechSynthesis.onvoiceschanged=fillVoices;setTimeout(fillVoices,800)}
 $("voice").addEventListener("change",()=>{LS.set("voice",$("voice").value)});
 async function hash(t){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("").slice(0,16)}
-function speakSynth(text,rate){return new Promise(res=>{if(!("speechSynthesis" in window))return res(false);const u=new SpeechSynthesisUtterance(text);u.lang="de-DE";u.rate=rate;const v=pickVoice();if(v)u.voice=v;let st=false;u.onstart=()=>{st=true};u.onend=()=>res(true);u.onerror=()=>res(st);speechSynthesis.speak(u);setTimeout(()=>{if(!st){speechSynthesis.cancel();res(false)}},2500)})}
+function speakSynth(text,rate){return new Promise(res=>{
+  if(!("speechSynthesis" in window))return res(false);
+  const parts=(text.match(/[^.!?]+[.!?]*\s*/g)||[text]).reduce((o,x)=>{if(o.length&&o[o.length-1].length+x.length<180)o[o.length-1]+=x;else o.push(x);return o},[]);
+  const v=pickVoice();let done=false,st=false;const fin=ok=>{if(!done){done=true;clearTimeout(wd);res(ok)}};
+  const wd=setTimeout(()=>fin(st),4000+text.split(/\s+/).length*520/rate);
+  parts.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t.trim());u.lang="de-DE";u.rate=rate;if(v)u.voice=v;u.onstart=()=>{st=true};if(i===parts.length-1){u.onend=()=>fin(true);u.onerror=()=>fin(st)}speechSynthesis.speak(u)});
+  if(speechSynthesis.paused)speechSynthesis.resume();
+})}
 function playFile(src,rate){return new Promise(res=>{player.src=src;player.playbackRate=rate;player.onended=()=>res(true);player.onerror=()=>res(false);player.play().catch(()=>res(false))})}
-async function play(){
+const HC=new Map();async function hashAll(){for(const x of SC)if(!HC.has(x.say))HC.set(x.say,await hash(x.say))}
+function fileFor(t){const h=HC.get(t);return h&&(AUDIO.files||{})[h]}
+function sayScene(s,rate){const f=fileFor(s.say);if(f)return playFile("audio/"+f,rate).then(ok=>ok||speakSynth(s.say,rate));return speakSynth(s.say,rate)}
+function play(){
   const id=++run,rate=+$("rate").value;build();setSpeak(true);
-  if("speechSynthesis" in window){speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(""))} /* iPhone: Ton im Tipp freischalten */
-  player.src="data:audio/mp3;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjU4Ljc2LjEwMAAAAAAAAAAAAAAA//tQxAADB8AhSmxhIIEVCSiJrDCQBTcu3UrAIwUdkRgQbFAZC1CQEwTJ9mjRvBA4UOLD8nKVOWfh+UlK3z/177OXrfOdKl7pyn3Xf//WreyTRUoAWgBgkOAGbZHBgG1OF6zM82DWbZaUmMBptgQhGjsyYqc9ae9XFz280948NMBWInljyzsNRFLPWdnZGWrddDsjK1unuSrVN9jJsK8KuQtQCtMBjCEtImISdNKJOopIpBFpNSMbIHCSRpRR5iakjTiyzLhchUUBwCgyKiweBv/7UsQbg8isVNoMPMjAAAA0gAAABEVFGmgqK////9bP/6XCykxBTUUzLjEwMKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq";player.play().catch(()=>{});
-  let any=false;
-  for(let i=0;i<SC.length;i++){if(id!==run)return;show(i);const s=SC[i],h=await hash(s.say),file=(AUDIO.files||{})[h];let ok=false;
-    if(file)ok=await playFile("audio/"+file,rate);
-    if(!ok&&id===run)ok=await speakSynth(s.say,rate);
-    if(!ok&&id===run){$("voiceinfo").textContent="Kein Ton? Lautlos-Schalter aus und lauter stellen.";await new Promise(r=>{timer=setTimeout(r,Math.max(5000,s.say.split(/\s+/).length*400/rate))})}
-    any=any||ok}
-  if(id===run)setSpeak(false)}
+  if("speechSynthesis" in window&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel();
+  (async()=>{ /* die erste Szene startet noch im Tipp, sonst bleibt das iPhone stumm */
+    for(let i=0;i<SC.length;i++){if(id!==run)return;show(i);const ok=await sayScene(SC[i],rate);
+      if(!ok&&id===run)$("voiceinfo").textContent="Kein Ton? Lautlos-Schalter aus und lauter stellen."}
+    if(id===run)setSpeak(false)})();
+}
 function stop(){run++;try{player.pause()}catch(e){}if("speechSynthesis" in window)speechSynthesis.cancel();clearTimeout(timer);setSpeak(false)}
 $("play").addEventListener("click",()=>speaking?stop():play());$("orb").addEventListener("click",()=>speaking?stop():play());
 $("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){if(speaking)stop();show(+b.dataset.i)}});
@@ -269,6 +276,7 @@ function render(){
   $("agenda").innerHTML=list.map(x=>`<li><span class="note">${esc(x.d===t?"heute":x.d.slice(8)+"."+x.d.slice(5,7)+".")} ${esc(x.t||"")}</span><span class="x">${esc(x.x)}</span><button type="button" data-id="${esc(x.id)}" aria-label="Löschen">✕</button></li>`).join("")||`<li class="note">Noch keine Termine.</li>`;
   if(!(document.activeElement&&document.activeElement.closest&&document.activeElement.closest(".hold"))){
     $("holdrows").innerHTML=PLAN.filter(a=>!a.idx).map(a=>{const x=(H.items||{})[a.s]||{};return `<tr><td>${esc(a.n)}</td><td class="n"><input type="number" step="any" min="0" data-s="${a.s}" data-f="qty" value="${esc(x.qty||"")}" aria-label="${esc(a.n)} Stück"></td><td class="n"><input type="number" step="any" min="0" data-s="${a.s}" data-f="cost" value="${esc(x.cost||"")}" aria-label="${esc(a.n)} Preis"></td></tr>`}).join("");$("capital").value=H.capital||""}
+  hashAll();
   $("chips").innerHTML=SC.map((s,i)=>`<button type="button" class="chip" role="tab" data-i="${i}">${esc(s.t)}</button>`).join("");
   if(!speaking){idle();if(!$("cap").textContent)$("cap").textContent="Hallo Mayo! Tippe auf ▶ Briefing oder auf mich. Mit „Sprich mit mir“ kannst du mir Fragen stellen."}chips();
 }
