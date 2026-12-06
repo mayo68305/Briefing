@@ -1,110 +1,73 @@
 {
  "briefing": {
-  "analysis": [
-   "Stimmung: Die Zwangsverkäufe lassen nach, die Panik ebbt etwas ab. Das ist aber noch kein Boden.",
-   "Bitcoin: Noch knapp 20 Prozent bis zu deinem ersten Kauf bei 36 500 Dollar. Die nicht aufgeladene Stufe bei 31 000 Dollar ist rund 40 Prozent entfernt, Nachladen ist nicht nötig.",
-   "Strategie: Weiter nichts kaufen vor dem 10. Dezember. Erst Fed und Nvidia abwarten, dann arbeiten die Limits für dich.",
-   "Im Blick: Fed am 8. und 9. Dezember, Nvidia-Bericht bis 9. Dezember, Nike-Zahlen am 17. Dezember."
-  ],
-  "asof": "2026-12-05T15:05:00+01:00",
-  "fx": null,
-  "news": [
-   "Bitcoin fängt sich nach dem Absturz: Tief bei 40 782 Dollar, jetzt wieder um 43 600 Dollar. Über 4 Milliarden Dollar an Positionen wurden zwangsverkauft.",
-   "Auslöser: Sorge um Quanten-Sicherheit nach einer NSA-Warnung, dazu Abflüsse aus Bitcoin-ETFs von über 1,2 Milliarden Dollar in zwei Tagen.",
-   "Aktien am Freitag: S&P 500 minus 1,5 Prozent, Nvidia minus 7,8 Prozent wegen verspätetem Quartalsbericht, Coinbase minus 6 Prozent.",
-   "US-Arbeitsmarkt: minus 6 000 Jobs im November. Fed-Entscheid am 9. Dezember."
-  ],
-  "note": "Krypto-Stand Samstagnachmittag; Aktien vom Freitagsschluss. Chainlink nicht neu abgefragt.",
+  "asof": "2026-12-06T09:00:00+01:00",
+  "note": "Automatisch aktualisiert von Claude.",
+  "fx": 1.08,
   "prices": {
    "BTC": {
-    "p": 43600,
-    "c": -8.9
-   },
-   "COIN": {
-    "c": -6.2,
-    "p": 94.29
+    "p": 43728,
+    "c": -1.9
    },
    "ETH": {
-    "p": 1338,
-    "c": -10.8
-   },
-   "GOOGL": {
-    "c": -2.2,
-    "p": 300
-   },
-   "HOOD": {
-    "c": null,
-    "p": 70
-   },
-   "IONQ": {
-    "c": null,
-    "p": 31
-   },
-   "LINK": {
-    "c": -17.9,
-    "p": 6.98
-   },
-   "NKE": {
-    "c": null,
-    "p": 34.74
-   },
-   "NVDA": {
-    "c": -7.8,
-    "p": 138.81
-   },
-   "RGTI": {
-    "c": null,
-    "p": 10.7
+    "p": 1388,
+    "c": -1.2
    },
    "SOL": {
-    "p": 57.2,
-    "c": -5.8
+    "p": 58.8,
+    "c": 2.4
    },
    "SPX": {
-    "c": -1.5,
-    "p": 7297
+    "p": 7297.07,
+    "c": -1.47
+   },
+   "NVDA": {
+    "p": 138.81,
+    "c": -7.81
+   },
+   "GOOGL": {
+    "p": 285.39,
+    "c": -2.17
+   },
+   "COIN": {
+    "p": 94.29,
+    "c": -3.2
    }
   },
   "ranges": {
-   "COIN": {
-    "lo": 94.29
-   },
-   "GOOGL": {
-    "hi": 403,
-    "lo": 265
-   },
-   "HOOD": {
-    "lo": 61.26
-   },
-   "IONQ": {
-    "hi": 74,
-    "lo": 20
-   },
-   "NKE": {
-    "hi": 69,
-    "lo": 31.97
-   },
    "NVDA": {
-    "lo": 124.5
+    "lo": 124.5,
+    "hi": 243.37
    }
   },
+  "news": [
+   "Bitcoin fiel am Samstag bis auf 40 833 $ (tiefster Stand seit Januar 2024) und hat sich auf rund 43 700 $ gefangen, liegt aber 27 % unter dem Stand vor einer Woche.",
+   "Auslöser bleibt die Quanten-Sorge nach der NSA-Warnung zur Verschlüsselung. Die NSA sieht keine akute Bedrohung, trotzdem zogen Anleger Do. und Fr. rund 1,25 Mrd. $ aus Bitcoin-ETFs ab.",
+   "Nvidia hat den Quartalsbericht (10-Q) wegen Mängeln in der internen Kontrolle verschoben und fiel am Freitag um 7,8 %. Frist ist der 9. Dezember.",
+   "Termine: Fed-Entscheid Mi. 9.12. um 20 Uhr (Zinserhöhung zu über 90 % erwartet), US-Inflation Do. 10.12. um 14:30 Uhr, Nike-Zahlen am 17.12."
+  ],
+  "analysis": [
+   "Stimmung: Krypto stabilisiert sich am Wochenende nach der Kapitulation, bei Aktien drückt die KI-Skepsis (OpenAI unter Plan, Nvidia-Bericht). Die Richtung entscheidet sich erst ab Mittwoch mit Fed und Inflation.",
+   "Im Blick: Alphabet steht mit 285,39 $ praktisch auf deinem ersten Limit von 285 $. Prüfe vor Börsenstart am Montag um 15:30 Uhr, ob die Order schon aktiv sein soll oder, wie bisher geplant, erst nach dem 10. Dezember.",
+   "Bitcoin: Bis zur ersten Stufe bei 36 500 $ fehlen rund 17 %. Die nicht aufgeladene Stufe bei 31 000 $ ist 29 % entfernt, Nachladen bei Bitvavo ist nicht nötig (Warnschwelle erst bei etwa 34 100 $).",
+   "Strategie: Nvidia liegt 5 % über dem Limit von 132 $, das aber erst nach sauber eingereichtem 10-Q gilt. Der S&P 500 ist 4 % über der ETF-Nachkaufmarke von 7 000 Punkten, Coinbase-Limits greifen erst bei BTC unter 35 000 $."
+  ],
   "review": {
-   "title": "Lagebericht",
-   "kicker": "Sonder-Briefing 5.12. · Krypto 24 h, Nvidia Freitag",
+   "title": "Monatsanalyse",
+   "kicker": "KW 49 · Rückblick November und Ausblick",
    "perf": {
-    "BTC": -19.9,
-    "ETH": -19.2,
-    "LINK": -17.9,
-    "NVDA": -7.8,
-    "SOL": -18.2
+    "BTC": -23,
+    "ETH": -26,
+    "SPX": -3.1
    },
    "points": [
-    "Krypto ist in der Kapitulation: Bitcoin ist in 24 Stunden um fast 20 Prozent auf rund 41 500 Dollar gefallen, Ethereum, Solana und Chainlink genauso stark.",
-    "Auslöser waren eine Warnung der NSA zu Risiken für Verschlüsselung durch KI, über 2,7 Milliarden Dollar Zwangsliquidationen und die größten Bitcoin-Zuflüsse auf Börsen seit 2022.",
-    "Die Wirtschaft schwächelt: Im November gingen 6 000 Jobs verloren, die Inflation liegt aber bei 3,7 Prozent und Öl der Sorte Brent bei etwa 93 Dollar.",
-    "Deshalb wird am 9. Dezember sogar eine Zinserhöhung der Fed erwartet. Das drückt Aktien und Krypto zusätzlich, das Rezessionsrisiko für 2027 liegt bei 30 bis 35 Prozent.",
-    "Bei Aktien ist der Boden wahrscheinlich noch nicht erreicht. Nvidia hat am Freitag 7,8 Prozent verloren und muss bis 9. Dezember den verspäteten Quartalsbericht einreichen.",
-    "Unser Fahrplan: Vor dem 10. Dezember kaufen wir nichts. Danach greifen die gestaffelten Limits, bei Bitcoin zuerst bei etwa 36 500 Dollar. Offen ist noch, ob dein Chancen-Topf bei Kraken oder Bitvavo liegt."
+    "November war der schwächste Krypto-Monat seit Jahren: Bitcoin −23 %, Ethereum −26 %, und die erste Dezemberwoche hat mit dem Quanten-Schock weitere 27 % gekostet. Der S&P 500 verlor 3,1 %, den dritten Monat in Folge, steht aber nur 6,7 % unter seinem Rekord vom Oktober.",
+    "Zinsen und Fed: Trotz Jobverlust im November wird wegen der hohen Inflation am 9.12. eine Zinserhöhung auf 4,00 bis 4,25 % erwartet. Wichtiger als der Schritt selbst sind die neuen Projektionen und die Inflationszahl am 10.12.",
+    "Konjunktur: Schwacher Arbeitsmarkt plus hohe Inflation ist ein Stagflations-Mix, das Rezessionsrisiko für 2027 wird auf 30 bis 35 % geschätzt. Das spricht für gestaffeltes Kaufen statt großer Einzelschritte.",
+    "Krypto-Zyklus: Bitcoin hat erstmals seit 2023 seinen realisierten Durchschnittspreis unterschritten. Historisch war das eine Zone für langfristige Käufer, oft aber mit weiteren Tiefs; das Quanten-Thema ist real, aber langfristig, entscheidend ist ein glaubwürdiger Upgrade-Pfad.",
+    "Tech, KI und Quanten: Die KI-Skepsis wächst (OpenAI unter Plan, Kontrollmängel bei Nvidia), Alphabet hält sich mit starkem Cloud-Wachstum und Waymo besser. IonQ und Rigetti fielen nach starker Woche am Freitag rund 10 %, dort bleiben nur kleine Positionen sinnvoll.",
+    "Deine Lage: Noch ist nichts investiert, die 110 000 € liegen bereit, und das ist in diesem Markt ein Vorteil. Alphabet steht am ersten Limit, Nvidia 5 % davor, Bitcoin 17 % vor der ersten Stufe.",
+    "Ziel finanzielle Freiheit in drei Jahren: Solche Abstürze sind die Einstiege, die ein ehrgeiziges Ziel braucht, aber der Weg dorthin wird zwischendurch Rückschläge von 30 bis 50 % bei Krypto enthalten. Durchhalten und nicht aus Emotion handeln ist der eigentliche Hebel.",
+    "Plan anpassen? Grundsätzlich nein, die gestaffelten Limits passen zur Lage. Offen sind nur: ob Alphabet und der MSCI-World-Start (4 000 € sofort) vor oder nach der Fed laufen sollen, und die Wahl Kraken oder Bitvavo für den Chancen-Topf."
    ]
   }
  },
@@ -113,17 +76,29 @@
    {
     "d": "2026-12-05",
     "p": {
-     "BTC": 43600,
-     "ETH": 1338,
-     "SOL": 57.2,
-     "LINK": 6.98,
-     "SPX": 7297,
-     "NVDA": 138.81,
-     "IONQ": 31,
+     "BTC": 41494,
+     "COIN": 94.29,
+     "ETH": 1274,
      "GOOGL": 300,
-     "RGTI": 10.7,
-     "NKE": 34.74,
      "HOOD": 70,
+     "IONQ": 31,
+     "LINK": 6.98,
+     "NKE": 34.74,
+     "NVDA": 138.81,
+     "RGTI": 10.7,
+     "SOL": 53.9,
+     "SPX": 7297
+    }
+   },
+   {
+    "d": "2026-12-06",
+    "p": {
+     "BTC": 43728,
+     "ETH": 1388,
+     "SOL": 58.8,
+     "SPX": 7297.07,
+     "NVDA": 138.81,
+     "GOOGL": 285.39,
      "COIN": 94.29
     }
    }
