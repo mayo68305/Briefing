@@ -1,20 +1,20 @@
 {
  "briefing": {
-  "asof": "2026-12-06T09:00:00+01:00",
+  "asof": "2026-12-07T07:45:00+01:00",
   "note": "Automatisch aktualisiert von Claude.",
-  "fx": 1.08,
+  "fx": 1.084,
   "prices": {
    "BTC": {
-    "p": 43728,
-    "c": -1.9
+    "p": 47886,
+    "c": 8.89
    },
    "ETH": {
-    "p": 1388,
-    "c": -1.2
+    "p": 1485.41,
+    "c": 7.02
    },
    "SOL": {
-    "p": 58.8,
-    "c": 2.4
+    "p": 61.15,
+    "c": 8.1
    },
    "SPX": {
     "p": 7297.07,
@@ -23,6 +23,10 @@
    "NVDA": {
     "p": 138.81,
     "c": -7.81
+   },
+   "IONQ": {
+    "p": 30.99,
+    "c": -10.54
    },
    "GOOGL": {
     "p": 285.39,
@@ -37,39 +41,24 @@
    "NVDA": {
     "lo": 124.5,
     "hi": 243.37
+   },
+   "IONQ": {
+    "lo": 20.28,
+    "hi": 73.65
    }
   },
   "news": [
-   "Bitcoin fiel am Samstag bis auf 40 833 $ (tiefster Stand seit Januar 2024) und hat sich auf rund 43 700 $ gefangen, liegt aber 27 % unter dem Stand vor einer Woche.",
-   "Auslöser bleibt die Quanten-Sorge nach der NSA-Warnung zur Verschlüsselung. Die NSA sieht keine akute Bedrohung, trotzdem zogen Anleger Do. und Fr. rund 1,25 Mrd. $ aus Bitcoin-ETFs ab.",
-   "Nvidia hat den Quartalsbericht (10-Q) wegen Mängeln in der internen Kontrolle verschoben und fiel am Freitag um 7,8 %. Frist ist der 9. Dezember.",
-   "Termine: Fed-Entscheid Mi. 9.12. um 20 Uhr (Zinserhöhung zu über 90 % erwartet), US-Inflation Do. 10.12. um 14:30 Uhr, Nike-Zahlen am 17.12."
+   "Krypto erholt sich kräftig: Bitcoin steigt über Nacht um fast 9 % auf rund 47 900 $, Ethereum (+7 %) und Solana (+8 %) ziehen mit. Glassnode schätzt die Verluste aus den Panikverkäufen am Wochenende auf rund 4 Mrd. $.",
+   "Zur Quanten-Sorge: Neun Bitcoin-Entwickler wollen bis Ende Januar 2027 ein quantensicheres Signaturverfahren vorschlagen. Metaplanet erwägt dagegen, 15 % seiner Bitcoin zu verkaufen.",
+   "Aktien starten nach dem schwachen Freitag (S&P 500 −1,5 %, Nvidia −7,8 %, IonQ −10,5 %) in die Woche. Nvidias Frist für den verschobenen Quartalsbericht (10-Q) endet am Mittwoch, 9.12.",
+   "Termine: Fed-Entscheid Mi. 9.12. um 20 Uhr mit erster Dezember-Pressekonferenz von Warsh (Zinserhöhung erwartet), US-Inflation Do. 10.12. um 14:30 Uhr, Nike-Zahlen am 17.12."
   ],
   "analysis": [
-   "Stimmung: Krypto stabilisiert sich am Wochenende nach der Kapitulation, bei Aktien drückt die KI-Skepsis (OpenAI unter Plan, Nvidia-Bericht). Die Richtung entscheidet sich erst ab Mittwoch mit Fed und Inflation.",
-   "Im Blick: Alphabet steht mit 285,39 $ praktisch auf deinem ersten Limit von 285 $. Prüfe vor Börsenstart am Montag um 15:30 Uhr, ob die Order schon aktiv sein soll oder, wie bisher geplant, erst nach dem 10. Dezember.",
-   "Bitcoin: Bis zur ersten Stufe bei 36 500 $ fehlen rund 17 %. Die nicht aufgeladene Stufe bei 31 000 $ ist 29 % entfernt, Nachladen bei Bitvavo ist nicht nötig (Warnschwelle erst bei etwa 34 100 $).",
-   "Strategie: Nvidia liegt 5 % über dem Limit von 132 $, das aber erst nach sauber eingereichtem 10-Q gilt. Der S&P 500 ist 4 % über der ETF-Nachkaufmarke von 7 000 Punkten, Coinbase-Limits greifen erst bei BTC unter 35 000 $."
-  ],
-  "review": {
-   "title": "Monatsanalyse",
-   "kicker": "KW 49 · Rückblick November und Ausblick",
-   "perf": {
-    "BTC": -23,
-    "ETH": -26,
-    "SPX": -3.1
-   },
-   "points": [
-    "November war der schwächste Krypto-Monat seit Jahren: Bitcoin −23 %, Ethereum −26 %, und die erste Dezemberwoche hat mit dem Quanten-Schock weitere 27 % gekostet. Der S&P 500 verlor 3,1 %, den dritten Monat in Folge, steht aber nur 6,7 % unter seinem Rekord vom Oktober.",
-    "Zinsen und Fed: Trotz Jobverlust im November wird wegen der hohen Inflation am 9.12. eine Zinserhöhung auf 4,00 bis 4,25 % erwartet. Wichtiger als der Schritt selbst sind die neuen Projektionen und die Inflationszahl am 10.12.",
-    "Konjunktur: Schwacher Arbeitsmarkt plus hohe Inflation ist ein Stagflations-Mix, das Rezessionsrisiko für 2027 wird auf 30 bis 35 % geschätzt. Das spricht für gestaffeltes Kaufen statt großer Einzelschritte.",
-    "Krypto-Zyklus: Bitcoin hat erstmals seit 2023 seinen realisierten Durchschnittspreis unterschritten. Historisch war das eine Zone für langfristige Käufer, oft aber mit weiteren Tiefs; das Quanten-Thema ist real, aber langfristig, entscheidend ist ein glaubwürdiger Upgrade-Pfad.",
-    "Tech, KI und Quanten: Die KI-Skepsis wächst (OpenAI unter Plan, Kontrollmängel bei Nvidia), Alphabet hält sich mit starkem Cloud-Wachstum und Waymo besser. IonQ und Rigetti fielen nach starker Woche am Freitag rund 10 %, dort bleiben nur kleine Positionen sinnvoll.",
-    "Deine Lage: Noch ist nichts investiert, die 110 000 € liegen bereit, und das ist in diesem Markt ein Vorteil. Alphabet steht am ersten Limit, Nvidia 5 % davor, Bitcoin 17 % vor der ersten Stufe.",
-    "Ziel finanzielle Freiheit in drei Jahren: Solche Abstürze sind die Einstiege, die ein ehrgeiziges Ziel braucht, aber der Weg dorthin wird zwischendurch Rückschläge von 30 bis 50 % bei Krypto enthalten. Durchhalten und nicht aus Emotion handeln ist der eigentliche Hebel.",
-    "Plan anpassen? Grundsätzlich nein, die gestaffelten Limits passen zur Lage. Offen sind nur: ob Alphabet und der MSCI-World-Start (4 000 € sofort) vor oder nach der Fed laufen sollen, und die Wahl Kraken oder Bitvavo für den Chancen-Topf."
-   ]
-  }
+   "Stimmung: Die Gegenbewegung bei Krypto ist deutlich, aber noch keine Trendwende. Bitcoin liegt weiter weit unter dem Stand vor dem Quanten-Schock, und vor Fed und Inflation bleibt das Risiko hoch.",
+   "Im Blick: Alphabet steht mit 285,39 $ praktisch auf deinem ersten Limit von 285 $. Entscheide vor Börsenstart heute um 15:30 Uhr, ob die Order schon aktiv sein soll oder wie geplant erst nach dem 10. Dezember.",
+   "Bitcoin: Durch die Erholung ist die erste Stufe bei 36 500 $ jetzt rund 24 % entfernt, die nicht aufgeladene Stufe bei 31 000 $ rund 35 %. Nachladen bei Bitvavo ist nicht nötig (Warnschwelle bei etwa 34 100 $).",
+   "Strategie: Nvidia liegt knapp 5 % über dem Limit von 132 $, das erst nach sauber eingereichtem 10-Q bis Mittwoch gilt. IonQ ist nach −10,5 % noch 13 % über dem Limit von 27 $, der S&P 500 4 % über der ETF-Nachkaufmarke von 7 000 Punkten. Nichts überstürzen."
+  ]
  },
  "history": {
   "days": [
@@ -94,10 +83,23 @@
     "d": "2026-12-06",
     "p": {
      "BTC": 43728,
+     "COIN": 94.29,
      "ETH": 1388,
+     "GOOGL": 285.39,
+     "NVDA": 138.81,
      "SOL": 58.8,
+     "SPX": 7297.07
+    }
+   },
+   {
+    "d": "2026-12-07",
+    "p": {
+     "BTC": 47886,
+     "ETH": 1485.41,
+     "SOL": 61.15,
      "SPX": 7297.07,
      "NVDA": 138.81,
+     "IONQ": 30.99,
      "GOOGL": 285.39,
      "COIN": 94.29
     }
