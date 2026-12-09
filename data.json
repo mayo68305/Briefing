@@ -1,59 +1,54 @@
 {
  "briefing": {
-  "asof": "2026-12-08T07:45:00+01:00",
+  "asof": "2026-12-09T07:45:00+01:00",
   "note": "Automatisch aktualisiert von Claude.",
-  "fx": 1.086,
   "prices": {
    "BTC": {
-    "p": 47562,
-    "c": -0.57
+    "p": 47502,
+    "c": -0.11
    },
    "ETH": {
-    "p": 1449.9,
-    "c": -2.36
+    "p": 1418.78,
+    "c": -2.12
    },
    "SOL": {
-    "p": 59.48,
-    "c": -3.65
+    "p": 59.53,
+    "c": -0.61
+   },
+   "LINK": {
+    "p": 7.18,
+    "c": -3.48
    },
    "SPX": {
-    "p": 7222.54,
-    "c": -1.02
+    "p": 7257.08,
+    "c": 0.48
    },
-   "NVDA": {
-    "p": 130.87,
-    "c": -5.72
-   },
-   "IONQ": {
-    "p": 31.21,
-    "c": 0.71
-   },
-   "RGTI": {
-    "p": 10.88,
-    "c": 1.92
+   "GOOGL": {
+    "p": 284.55,
+    "c": -1.11
    }
   },
   "ranges": {
-   "NVDA": {
-    "lo": 124.5,
-    "hi": 243.37
-   },
    "IONQ": {
     "lo": 20.28,
     "hi": 73.65
+   },
+   "NVDA": {
+    "lo": 124.5,
+    "hi": 243.37
    }
   },
   "news": [
-   "Nvidia fällt um 5,7 % auf 130,87 $. In der Fristverlängerung (NT 10-Q) nennt der Konzern vier wesentliche Schwächen der internen Kontrollen, unter anderem nicht gemeldete Beziehungen im Top-Management. Der 10-Q muss bis Mittwoch, 9.12., eingereicht werden.",
-   "Der S&P 500 verliert 1,0 % auf 7 222 Punkte, Tesla bricht nach dem Ende der Fusionsgespräche mit SpaceX um gut 10 % ein. Quantenwerte halten sich: IonQ +0,7 % nach neuen Aufträgen in Großbritannien und Utah, Rigetti +1,9 %.",
-   "Krypto konsolidiert nach der Erholung: Bitcoin hält sich bei rund 47 500 $ (−0,6 %), Ethereum (−2,4 %) und Solana (−3,7 %) geben etwas ab. Strategy hat weitere 500 BTC gekauft.",
-   "Termine: Fed-Entscheid Mi. 9.12. um 20 Uhr mit Pressekonferenz, US-Inflation Do. 10.12. um 14:30 Uhr, Nike-Zahlen am 17.12."
+   "Heute ist Stichtag: Nvidia muss den verspäteten 10-Q bis Mittwoch, 9.12., einreichen. Die Aktie gab gestern nochmals knapp 1 % auf rund 130 $ nach, dazu kommen Berichte über eine Anklage wegen umgeleiteter GPUs; Jensen Huang sagt am Donnerstag vor einem Ausschuss des Repräsentantenhauses aus.",
+   "Der S&P 500 erholt sich um 0,5 % auf 7 257 Punkte, getragen von Software und Cybersecurity (Microsoft +4 %). Alphabet verliert gut 1 % auf rund 284,55 $.",
+   "Krypto tritt auf der Stelle: Bitcoin bei rund 47 500 $, Ethereum (−2,1 %) und Chainlink (−3,5 %) schwächer. Spot-Bitcoin-ETFs verbuchten an zwei Tagen rund 630 Mio. $ Zuflüsse.",
+   "Termine: Fed-Entscheid heute um 20 Uhr, eine Zinserhöhung um 0,25 Prozentpunkte ist fast vollständig eingepreist. US-Inflation Do. 10.12. um 14:30 Uhr, Nike-Zahlen am 17.12."
   ],
   "analysis": [
-   "Nvidia: Der Kurs liegt jetzt unter deinem ersten Limit von 132 $, die Bedingung ist aber nicht erfüllt. Der 10-Q fehlt noch, und die gemeldeten Kontrollschwächen betreffen die Unternehmensführung, das ist mehr als eine Formalie. Eine Order sollte erst greifen, wenn der Bericht bis Mittwoch sauber vorliegt. Bis zur zweiten Stufe bei 126 $ sind es noch rund 3,7 %.",
-   "Bitcoin: Bis zur ersten Stufe bei 36 500 $ fehlen rund 23 %, bis zur nicht aufgeladenen Stufe bei 31 000 $ rund 35 %. Nachladen bei Bitvavo ist nicht nötig (Warnschwelle bei etwa 34 100 $).",
-   "Im Blick: Alphabet hat sich gestern leicht vom Limit bei 285 $ entfernt (heute ohne gesicherten Schlusskurs). IonQ liegt rund 16 % über 27 $, Rigetti rund 15 % über 9,50 $, der S&P 500 gut 3 % über der ETF-Nachkaufmarke von 7 000 Punkten.",
-   "Strategie: Mit Fed am Mittwoch und Inflation am Donnerstag sind größere Schwankungen wahrscheinlich. Bei Nvidia erst den 10-Q abwarten, sonst gilt: nichts überstürzen."
+   "Alphabet: Der Kurs liegt mit rund 284,55 $ knapp unter deinem ersten Limit von 285 $, die Stufe ist damit erreicht. Zweite Stufe bei 268 $ liegt rund 6 % tiefer; wegen der Fed heute Abend ist ein Kauf über eine Limit-Order ruhiger als ein spontaner Kauf.",
+   "Nvidia: Mit rund 130 $ unter dem ersten Limit von 132 $, aber die Bedingung bleibt offen. Erst wenn der 10-Q heute sauber vorliegt, greift dein Plan; bis zur zweiten Stufe bei 126 $ sind es rund 3 %.",
+   "Bitcoin: Bis zur ersten Stufe bei 36 500 $ fehlen rund 23 %, bis zur nicht aufgeladenen Stufe bei 31 000 $ rund 35 %. Kein Nachladen bei Bitvavo nötig (Warnschwelle bei etwa 34 100 $).",
+   "Strategie: Eine Zinserhöhung ist eingepreist, Bewegung kommt eher von Ausblick und Pressekonferenz. Der S&P 500 liegt rund 3,5 % über der ETF-Nachkaufmarke von 7 000 Punkten; nichts überstürzen."
   ]
  },
  "history": {
@@ -91,13 +86,13 @@
     "d": "2026-12-07",
     "p": {
      "BTC": 47886,
+     "COIN": 94.29,
      "ETH": 1485.41,
-     "SOL": 61.15,
-     "SPX": 7297.07,
-     "NVDA": 138.81,
-     "IONQ": 30.99,
      "GOOGL": 285.39,
-     "COIN": 94.29
+     "IONQ": 30.99,
+     "NVDA": 138.81,
+     "SOL": 61.15,
+     "SPX": 7297.07
     }
    },
    {
@@ -105,11 +100,22 @@
     "p": {
      "BTC": 47562,
      "ETH": 1449.9,
-     "SOL": 59.48,
-     "SPX": 7222.54,
-     "NVDA": 130.87,
      "IONQ": 31.21,
-     "RGTI": 10.88
+     "NVDA": 130.87,
+     "RGTI": 10.88,
+     "SOL": 59.48,
+     "SPX": 7222.54
+    }
+   },
+   {
+    "d": "2026-12-09",
+    "p": {
+     "BTC": 47502,
+     "ETH": 1418.78,
+     "SOL": 59.53,
+     "LINK": 7.18,
+     "SPX": 7257.08,
+     "GOOGL": 284.55
     }
    }
   ]
