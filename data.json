@@ -1,55 +1,76 @@
 {
  "briefing": {
-  "asof": "2026-12-09T07:45:00+01:00",
+  "analysis": [
+   "Nvidia: Der 10-Q liegt fristgerecht vor und bestätigt die Zahlen, die Kontrollen gelten aber als nicht wirksam und es laufen Untersuchungen. Ob das für dich 'sauber eingereicht' ist, solltest du bewusst entscheiden; der Kurs liegt mit 132,82 $ nur 0,6 % über der ersten Stufe von 132 $, die zweite bei 126 $ ist rund 5 % entfernt.",
+   "Alphabet: Mit 282,54 $ weiter unter deiner ersten Stufe von 285 $, sie bleibt erreicht. Bis zur zweiten Stufe bei 268 $ sind es rund 5 %; vor den Inflationsdaten heute Nachmittag ist eine Limit-Order ruhiger als ein spontaner Kauf.",
+   "Bitcoin: Bis zur ersten Stufe bei 36 500 $ fehlen rund 25 %, bis zur nicht aufgeladenen Stufe bei 31 000 $ rund 36 %. Kein Nachladen bei Bitvavo nötig; Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht.",
+   "Im Blick: Robinhood (−17 % bis 62 $), IonQ (−16 % bis 27 $) und Rigetti (−16 % bis 9,50 $) sind nach dem Anstieg gestern weiter weg von ihren Limits. Der S&P 500 liegt rund 3,6 % über der ETF-Nachkaufmarke von 7 000 Punkten; eine heiße Inflationszahl heute könnte das schnell ändern, also nichts überstürzen."
+  ],
+  "asof": "2026-12-10T07:50:00+01:00",
+  "fx": 1.0864,
+  "news": [
+   "Nvidia hat den verspäteten 10-Q gestern um 22:41 Uhr knapp vor Fristende eingereicht: keine Korrektur früherer Abschlüsse, alle Zahlen wie am 17.11. gemeldet, aber wesentliche Schwächen in der internen Kontrolle und laufende Untersuchungen (u. a. Exportkontrollen, Verhalten der Führung). Die Aktie schloss 2,3 % höher bei 132,82 $ und legte nachbörslich weiter zu; Jensen Huang sagt heute vor einem Ausschuss des Repräsentantenhauses aus.",
+   "Die Fed hat den Leitzins wie erwartet um 0,25 Prozentpunkte auf 4,00–4,25 % angehoben und signalisiert für 2027 mindestens zwei weitere Erhöhungen. Der S&P 500 schloss unverändert bei 7 258 Punkten; Broadcom übertraf nachbörslich die Erwartungen, Nasdaq-Futures liegen rund 0,5 % im Plus.",
+   "Krypto erholt sich: Bitcoin sprang zeitweise über 50 000 $ und steht heute früh bei rund 48 700 $ (+2,3 %), Ethereum bei gut 1 500 $. Coinbase (+8,8 %) und Robinhood (+7,2 %) zogen kräftig an.",
+   "Termine: US-Inflation (November) heute um 14:30 Uhr, erwartet wird eine leichte Abschwächung der Kernrate; Nike-Zahlen am 17.12."
+  ],
   "note": "Automatisch aktualisiert von Claude.",
   "prices": {
    "BTC": {
-    "p": 47502,
-    "c": -0.11
+    "c": 2.3,
+    "p": 48700
+   },
+   "COIN": {
+    "c": 8.8,
+    "p": 107.39
    },
    "ETH": {
-    "p": 1418.78,
-    "c": -2.12
-   },
-   "SOL": {
-    "p": 59.53,
-    "c": -0.61
-   },
-   "LINK": {
-    "p": 7.18,
-    "c": -3.48
-   },
-   "SPX": {
-    "p": 7257.08,
-    "c": 0.48
+    "c": 5.68,
+    "p": 1510.47
    },
    "GOOGL": {
-    "p": 284.55,
-    "c": -1.11
+    "c": -0.71,
+    "p": 282.54
+   },
+   "HOOD": {
+    "c": 7.2,
+    "p": 74.35
+   },
+   "IONQ": {
+    "c": 3.6,
+    "p": 32.17
+   },
+   "LINK": {
+    "c": 1.97,
+    "p": 7.46
+   },
+   "NVDA": {
+    "c": 2.28,
+    "p": 132.82
+   },
+   "RGTI": {
+    "c": 3.3,
+    "p": 11.3
+   },
+   "SPX": {
+    "c": 0.01,
+    "p": 7258.07
    }
   },
   "ranges": {
    "IONQ": {
-    "lo": 20.28,
-    "hi": 73.65
+    "hi": 73.65,
+    "lo": 20.28
    },
    "NVDA": {
-    "lo": 124.5,
-    "hi": 243.37
+    "hi": 243.37,
+    "lo": 124.5
+   },
+   "RGTI": {
+    "hi": 28.06,
+    "lo": 6.87
    }
-  },
-  "news": [
-   "Heute ist Stichtag: Nvidia muss den verspäteten 10-Q bis Mittwoch, 9.12., einreichen. Die Aktie gab gestern nochmals knapp 1 % auf rund 130 $ nach, dazu kommen Berichte über eine Anklage wegen umgeleiteter GPUs; Jensen Huang sagt am Donnerstag vor einem Ausschuss des Repräsentantenhauses aus.",
-   "Der S&P 500 erholt sich um 0,5 % auf 7 257 Punkte, getragen von Software und Cybersecurity (Microsoft +4 %). Alphabet verliert gut 1 % auf rund 284,55 $.",
-   "Krypto tritt auf der Stelle: Bitcoin bei rund 47 500 $, Ethereum (−2,1 %) und Chainlink (−3,5 %) schwächer. Spot-Bitcoin-ETFs verbuchten an zwei Tagen rund 630 Mio. $ Zuflüsse.",
-   "Termine: Fed-Entscheid heute um 20 Uhr, eine Zinserhöhung um 0,25 Prozentpunkte ist fast vollständig eingepreist. US-Inflation Do. 10.12. um 14:30 Uhr, Nike-Zahlen am 17.12."
-  ],
-  "analysis": [
-   "Alphabet: Der Kurs liegt mit rund 284,55 $ knapp unter deinem ersten Limit von 285 $, die Stufe ist damit erreicht. Zweite Stufe bei 268 $ liegt rund 6 % tiefer; wegen der Fed heute Abend ist ein Kauf über eine Limit-Order ruhiger als ein spontaner Kauf.",
-   "Nvidia: Mit rund 130 $ unter dem ersten Limit von 132 $, aber die Bedingung bleibt offen. Erst wenn der 10-Q heute sauber vorliegt, greift dein Plan; bis zur zweiten Stufe bei 126 $ sind es rund 3 %.",
-   "Bitcoin: Bis zur ersten Stufe bei 36 500 $ fehlen rund 23 %, bis zur nicht aufgeladenen Stufe bei 31 000 $ rund 35 %. Kein Nachladen bei Bitvavo nötig (Warnschwelle bei etwa 34 100 $).",
-   "Strategie: Eine Zinserhöhung ist eingepreist, Bewegung kommt eher von Ausblick und Pressekonferenz. Der S&P 500 liegt rund 3,5 % über der ETF-Nachkaufmarke von 7 000 Punkten; nichts überstürzen."
-  ]
+  }
  },
  "history": {
   "days": [
@@ -112,10 +133,25 @@
     "p": {
      "BTC": 47502,
      "ETH": 1418.78,
-     "SOL": 59.53,
+     "GOOGL": 284.55,
      "LINK": 7.18,
-     "SPX": 7257.08,
-     "GOOGL": 284.55
+     "SOL": 59.53,
+     "SPX": 7257.08
+    }
+   },
+   {
+    "d": "2026-12-10",
+    "p": {
+     "BTC": 48700,
+     "ETH": 1510.47,
+     "LINK": 7.46,
+     "SPX": 7258.07,
+     "NVDA": 132.82,
+     "GOOGL": 282.54,
+     "IONQ": 32.17,
+     "RGTI": 11.3,
+     "HOOD": 74.35,
+     "COIN": 107.39
     }
    }
   ]
