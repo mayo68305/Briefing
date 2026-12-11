@@ -1,76 +1,92 @@
 {
  "briefing": {
-  "analysis": [
-   "Nvidia: Der 10-Q liegt fristgerecht vor und bestätigt die Zahlen, die Kontrollen gelten aber als nicht wirksam und es laufen Untersuchungen. Ob das für dich 'sauber eingereicht' ist, solltest du bewusst entscheiden; der Kurs liegt mit 132,82 $ nur 0,6 % über der ersten Stufe von 132 $, die zweite bei 126 $ ist rund 5 % entfernt.",
-   "Alphabet: Mit 282,54 $ weiter unter deiner ersten Stufe von 285 $, sie bleibt erreicht. Bis zur zweiten Stufe bei 268 $ sind es rund 5 %; vor den Inflationsdaten heute Nachmittag ist eine Limit-Order ruhiger als ein spontaner Kauf.",
-   "Bitcoin: Bis zur ersten Stufe bei 36 500 $ fehlen rund 25 %, bis zur nicht aufgeladenen Stufe bei 31 000 $ rund 36 %. Kein Nachladen bei Bitvavo nötig; Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht.",
-   "Im Blick: Robinhood (−17 % bis 62 $), IonQ (−16 % bis 27 $) und Rigetti (−16 % bis 9,50 $) sind nach dem Anstieg gestern weiter weg von ihren Limits. Der S&P 500 liegt rund 3,6 % über der ETF-Nachkaufmarke von 7 000 Punkten; eine heiße Inflationszahl heute könnte das schnell ändern, also nichts überstürzen."
-  ],
-  "asof": "2026-12-10T07:50:00+01:00",
-  "fx": 1.0864,
-  "news": [
-   "Nvidia hat den verspäteten 10-Q gestern um 22:41 Uhr knapp vor Fristende eingereicht: keine Korrektur früherer Abschlüsse, alle Zahlen wie am 17.11. gemeldet, aber wesentliche Schwächen in der internen Kontrolle und laufende Untersuchungen (u. a. Exportkontrollen, Verhalten der Führung). Die Aktie schloss 2,3 % höher bei 132,82 $ und legte nachbörslich weiter zu; Jensen Huang sagt heute vor einem Ausschuss des Repräsentantenhauses aus.",
-   "Die Fed hat den Leitzins wie erwartet um 0,25 Prozentpunkte auf 4,00–4,25 % angehoben und signalisiert für 2027 mindestens zwei weitere Erhöhungen. Der S&P 500 schloss unverändert bei 7 258 Punkten; Broadcom übertraf nachbörslich die Erwartungen, Nasdaq-Futures liegen rund 0,5 % im Plus.",
-   "Krypto erholt sich: Bitcoin sprang zeitweise über 50 000 $ und steht heute früh bei rund 48 700 $ (+2,3 %), Ethereum bei gut 1 500 $. Coinbase (+8,8 %) und Robinhood (+7,2 %) zogen kräftig an.",
-   "Termine: US-Inflation (November) heute um 14:30 Uhr, erwartet wird eine leichte Abschwächung der Kernrate; Nike-Zahlen am 17.12."
-  ],
+  "asof": "2026-12-11T07:45:00+01:00",
   "note": "Automatisch aktualisiert von Claude.",
+  "fx": 1.0767,
   "prices": {
    "BTC": {
-    "c": 2.3,
-    "p": 48700
-   },
-   "COIN": {
-    "c": 8.8,
-    "p": 107.39
+    "p": 46621,
+    "c": -4.2
    },
    "ETH": {
-    "c": 5.68,
-    "p": 1510.47
+    "p": 1449.2,
+    "c": -4.06
    },
-   "GOOGL": {
-    "c": -0.71,
-    "p": 282.54
-   },
-   "HOOD": {
-    "c": 7.2,
-    "p": 74.35
-   },
-   "IONQ": {
-    "c": 3.6,
-    "p": 32.17
+   "SOL": {
+    "p": 57.95,
+    "c": -5.13
    },
    "LINK": {
-    "c": 1.97,
-    "p": 7.46
-   },
-   "NVDA": {
-    "c": 2.28,
-    "p": 132.82
-   },
-   "RGTI": {
-    "c": 3.3,
-    "p": 11.3
+    "p": 7.24,
+    "c": -2.59
    },
    "SPX": {
-    "c": 0.01,
-    "p": 7258.07
+    "p": 7046.57,
+    "c": -2.91
+   },
+   "NVDA": {
+    "p": 125.57,
+    "c": -5.46
+   },
+   "IONQ": {
+    "p": 30.01,
+    "c": -6.7
+   },
+   "GOOGL": {
+    "p": 271.97,
+    "c": -3.74
+   },
+   "RGTI": {
+    "p": 10.58,
+    "c": -6.37
+   },
+   "COIN": {
+    "p": 99.91,
+    "c": -6.97
    }
   },
   "ranges": {
-   "IONQ": {
-    "hi": 73.65,
-    "lo": 20.28
-   },
    "NVDA": {
-    "hi": 243.37,
-    "lo": 124.5
+    "lo": 124.5,
+    "hi": 243.37
+   },
+   "IONQ": {
+    "lo": 20.28,
+    "hi": 73.65
+   },
+   "GOOGL": {
+    "lo": 262.73,
+    "hi": 408.61
    },
    "RGTI": {
-    "hi": 28.06,
-    "lo": 6.87
+    "lo": 6.87,
+    "hi": 28.06
+   },
+   "NKE": {
+    "lo": 31.97,
+    "hi": 69.14
+   },
+   "HOOD": {
+    "lo": 61.26,
+    "hi": 137.46
+   },
+   "COIN": {
+    "lo": 90.32,
+    "hi": 278.2
    }
-  }
+  },
+  "news": [
+   "Kräftiger Ausverkauf an der Wall Street: Der S&P 500 fiel um 2,9 % auf 7 047 Punkte, der Dow verlor rund 1 590 Punkte (−3,1 %), die Nasdaq rund 3 %; der Angstindex VIX stieg auf 26. Auslöser waren die Inflationsdaten und der Baustopp beim Nvidia-gestützten Rechenzentrumsprojekt von Nscale in West Virginia, weil die Finanzierung stockt; das schürte Zweifel an den KI-Investitionen.",
+   "US-Inflation November: Gesamtrate 3,7 % (Monat −0,1 %, wegen billigeren Benzins), Kernrate aber 2,9 % und damit so hoch wie seit 14 Monaten nicht. Nach der Zinserhöhung am Mittwoch bleibt die Fed damit eher straff.",
+   "Nvidia fiel um 5,5 % auf 125,57 $, knapp über dem Jahrestief von 124,50 $: Der 10-Q nennt mögliche Strafen wegen Verstößen gegen Exportkontrollen, und nach Jensen Huangs vertraulicher Anhörung im Geheimdienstausschuss gab es scharfe Kritik von Abgeordneten. Alphabet verlor 3,7 %, Coinbase rund 7 %, IonQ und Rigetti 6–7 %.",
+   "Krypto gibt nach: Bitcoin rund 46 600 $ (−4,2 %) bei erneuten ETF-Abflüssen, Ethereum rund 1 450 $. Termin: Nike-Zahlen am 17.12."
+  ],
+  "analysis": [
+   "Stimmung: Risiko-aus-Tag mit Inflation, Fed und KI-Finanzierungssorgen gleichzeitig; der S&P 500 steht nur noch 0,7 % über deiner ETF-Nachkaufmarke von 7 000 Punkten, die zweite bei 6 650 ist rund 5,6 % entfernt.",
+   "Nvidia: Mit 125,57 $ sind beide ersten Stufen (132 und 126 $) erreicht, bis 118 $ sind es rund 6 %. Deine Bedingung 'sauber eingereichter 10-Q' ist fraglich: fristgerecht eingereicht, aber mit unwirksamen Kontrollen, laufenden Untersuchungen und jetzt möglichen Strafen; das bewusst entscheiden, nicht aus dem Bauch.",
+   "Alphabet: Mit 271,97 $ ist die erste Stufe (285 $) erreicht und die zweite bei 268 $ nur noch rund 1,5 % entfernt. Bitcoin: bis zur ersten Stufe bei 36 500 $ fehlen rund 22 %, kein Nachladen bei Bitvavo nötig; Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht.",
+   "Im Blick: IonQ (rund 10 % bis 27 $) und Rigetti (rund 10 % bis 9,50 $) rücken näher; Robinhood handelte gestern um 70 $ (Limit 62 $). Bei VIX über 25 sind gestaffelte Limit-Orders ruhiger als Käufe in den fallenden Markt."
+  ]
  },
  "history": {
   "days": [
@@ -143,15 +159,30 @@
     "d": "2026-12-10",
     "p": {
      "BTC": 48700,
+     "COIN": 107.39,
      "ETH": 1510.47,
-     "LINK": 7.46,
-     "SPX": 7258.07,
-     "NVDA": 132.82,
      "GOOGL": 282.54,
-     "IONQ": 32.17,
-     "RGTI": 11.3,
      "HOOD": 74.35,
-     "COIN": 107.39
+     "IONQ": 32.17,
+     "LINK": 7.46,
+     "NVDA": 132.82,
+     "RGTI": 11.3,
+     "SPX": 7258.07
+    }
+   },
+   {
+    "d": "2026-12-11",
+    "p": {
+     "BTC": 46621,
+     "ETH": 1449.2,
+     "SOL": 57.95,
+     "LINK": 7.24,
+     "SPX": 7046.57,
+     "NVDA": 125.57,
+     "IONQ": 30.01,
+     "GOOGL": 271.97,
+     "RGTI": 10.58,
+     "COIN": 99.91
     }
    }
   ]
