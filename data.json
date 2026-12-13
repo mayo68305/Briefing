@@ -1,24 +1,28 @@
 {
  "briefing": {
-  "asof": "2026-12-12T08:45:00+01:00",
+  "asof": "2026-12-13T08:45:00+01:00",
   "note": "Automatisch aktualisiert von Claude.",
-  "fx": 1.0838,
+  "fx": 1.0786,
   "prices": {
    "BTC": {
-    "p": 47588,
-    "c": 1.36
+    "p": 48363,
+    "c": 1.64
    },
    "ETH": {
-    "p": 1460.73,
-    "c": 0.79
+    "p": 1486.46,
+    "c": 1.85
    },
    "SOL": {
-    "p": 57.96,
-    "c": 1.2
+    "p": 58.02,
+    "c": 0.16
    },
    "LINK": {
-    "p": 7.28,
-    "c": 3.57
+    "p": 7.26,
+    "c": 0.42
+   },
+   "ONDO": {
+    "p": 0.2173,
+    "c": -0.5
    },
    "SPX": {
     "p": 7066.17,
@@ -31,6 +35,10 @@
    "GOOGL": {
     "p": 268.85,
     "c": -1.15
+   },
+   "IONQ": {
+    "p": 29,
+    "c": -3.4
    }
   },
   "ranges": {
@@ -64,17 +72,37 @@
    }
   },
   "news": [
-   "Leichte Erholung am Freitag: Der S&P 500 schloss mit +0,28 % bei 7 066 Punkten, die Nasdaq stieg um 1,1 %, getragen von Chipwerten (Broadcom +8,7 % nach starkem KI-Ausblick, Halbleiterindex +4,2 %). Auf Wochensicht bleibt beim S&P 500 dennoch ein Minus von 3,2 %; der Ölpreis fiel am Freitag um rund 6 %.",
-   "Nvidia erholte sich um 1,6 % auf 127,53 $, liegt auf Wochensicht aber rund 8 % im Minus. Alphabet markierte im Handel ein neues 52-Wochen-Tief um 262 $ und schloss bei 268,85 $ (−1,2 %); Quantenwerte und Robinhood blieben schwach.",
-   "Krypto stabilisiert sich: Bitcoin rund 47 600 $ (+1,4 %), Ethereum rund 1 460 $, Chainlink 7,28 $ (+3,6 %). Der Fear-&-Greed-Index steht mit 4–5 von 100 auf extremer Angst.",
-   "Termine: Die Bank of England entscheidet nächste Woche (der Markt erwartet eine Zinserhöhung), Nike legt am 17.12. Zahlen vor."
+   "Ruhiges Wochenende: Bitcoin legt auf rund 48 400 $ zu (+1,6 %), Ethereum auf rund 1 490 $; schließt BTC die Woche heute Abend über rund 46 500 $, endet die Serie von neun roten Wochenkerzen.",
+   "Die Aktienmärkte waren geschlossen; der S&P 500 hatte die Woche nach der Fed-Zinserhöhung mit −3,2 % bei 7 066 Punkten beendet, IonQ schloss am Freitag bei 29,00 $ (−3,4 %).",
+   "Termine der neuen Woche: Oracle-Zahlen (Mo.), Erzeugerpreise (Di.), Einzelhandelsumsätze (Mi.), Micron und Nike nach US-Börsenschluss am Donnerstag, dazu Zinsentscheide von Bank of England und Bank of Japan sowie der große Verfallstag am Freitag."
   ],
   "analysis": [
-   "Stimmung: Nach dem Ausverkauf vom Donnerstag nur eine zaghafte Erholung, Krypto in extremer Angst; das Wochenende eignet sich, die Limits in Ruhe zu prüfen statt am Montag spontan zu reagieren.",
-   "Alphabet: Mit 268,85 $ liegt die Aktie nur 0,3 % über deiner zweiten Stufe von 268 $, im Freitagshandel war sie mit rund 262 $ sogar kurz darunter; die erste Stufe (285 $) ist erreicht. Nvidia: Die Stufe 132 $ ist erreicht, 126 $ nur 1,2 % entfernt, bis 118 $ rund 7,5 %; die 10-Q-Bedingung bleibt eine bewusste Entscheidung.",
-   "Bitcoin und ETF: BTC steht rund 23 % über der ersten Stufe von 36 500 $, kein Nachladen bei Bitvavo nötig (31 000 $ ist über 50 % entfernt), Coinbase bleibt gesperrt. Der S&P 500 liegt 0,9 % über der ETF-Nachkaufmarke von 7 000, die zweite bei 6 650 ist rund 5,9 % entfernt.",
-   "Im Blick: IonQ handelte am Freitag um 29 $ (Limit 27 $, rund 7 % entfernt); Nike erst nach den Zahlen am 17.12. Nach Fed-Erhöhung und hoher Kerninflation sind gestaffelte Limit-Orders ruhiger als Hinterherkaufen."
-  ]
+   "Stimmung: Krypto erholt sich am Wochenende leicht, die Angst bleibt aber extrem; bei Aktien wirkt die Fed-Erhöhung nach, die Erholung vom Freitag war zaghaft.",
+   "Alphabet und Nvidia: Alphabet steht mit 268,85 $ nur 0,3 % über deiner zweiten Stufe (268 $), beide Stufen sind damit praktisch erreicht. Nvidia liegt mit 127,53 $ unter 132 $ und 1,2 % über 126 $; 118 $ sind rund 7,5 % entfernt, die 10-Q-Bedingung bleibt deine bewusste Entscheidung.",
+   "Bitcoin und ETF: BTC steht rund 32 % über der ersten Stufe (36 500 $), bis zur nicht aufgeladenen Stufe 31 000 $ sind es über 50 %, also kein Nachladen bei Bitvavo nötig; Coinbase bleibt gesperrt. Der S&P 500 ist 0,9 % von der ETF-Nachkaufmarke 7 000 entfernt.",
+   "Im Blick: IonQ 7,4 % über dem Limit von 27 $; Nike erst nach den Zahlen am Donnerstag. Die Woche ist termindicht, gestaffelte Limits sind ruhiger als Reaktionen auf einzelne Tage."
+  ],
+  "review": {
+   "title": "Wochenanalyse",
+   "kicker": "KW 50 · Rückblick und Ausblick",
+   "perf": {
+    "BTC": 10.6,
+    "ETH": 7.1,
+    "SOL": -1.3,
+    "ONDO": -2.9,
+    "SPX": -3.2,
+    "NVDA": -8.1,
+    "GOOGL": -5.8,
+    "IONQ": -6.4
+   },
+   "points": [
+    "Die Woche wurde von der Zinserhöhung der Fed und den Signalen weiterer Erhöhungen geprägt: Der S&P 500 verlor 3,2 %, Tech und Wachstumswerte traf es stärker, erst Broadcoms KI-Ausblick brachte am Freitag etwas Entlastung.",
+    "Krypto lief gegen den Trend: Bitcoin stieg über sieben Tage um gut 10 %, kurz sogar über 51 000 $, gab einen Teil aber wieder ab; die Stimmung bleibt bei extremer Angst.",
+    "Deine Limits: Bei Alphabet sind 285 $ und praktisch auch 268 $ erreicht, bei Nvidia 132 $, 126 $ ist nah; Bitcoin ist mit rund 32 % Abstand zur ersten Stufe weit entfernt, der S&P 500 knapp vor der ETF-Marke 7 000.",
+    "Kommende Woche zählen Erzeugerpreise (Di.), Einzelhandelsumsätze (Mi.), Micron als KI-Speicher-Gradmesser und Nike (beide Do.) sowie die Notenbanken in London und Tokio; der Verfallstag am Freitag kann für Schwankungen sorgen.",
+    "Plan für die Woche: bestehende gestaffelte Limits stehen lassen statt nachzujagen, Nike erst nach den Zahlen neu bewerten, bei Nvidia die 10-Q-Bedingung bewusst entscheiden und Bitcoin nur an den festgelegten Stufen kaufen."
+   ]
+  }
  },
  "history": {
   "days": [
@@ -183,6 +211,20 @@
      "SPX": 7066.17,
      "NVDA": 127.53,
      "GOOGL": 268.85
+    }
+   },
+   {
+    "d": "2026-12-13",
+    "p": {
+     "BTC": 48363,
+     "ETH": 1486.46,
+     "SOL": 58.02,
+     "LINK": 7.26,
+     "ONDO": 0.2173,
+     "SPX": 7066.17,
+     "NVDA": 127.53,
+     "GOOGL": 268.85,
+     "IONQ": 29
     }
    }
   ]
