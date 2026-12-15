@@ -1,40 +1,44 @@
 {
  "briefing": {
-  "asof": "2026-12-14T08:15:00+01:00",
+  "analysis": [
+   "Stimmung: Breiter Risikoabbau in Krypto und Tech bei extremer Angst und steigenden Zinserwartungen; das ist ein Umfeld, in dem Limits greifen, aber auch weiter fallende Kurse möglich sind.",
+   "ETF-Marke erreicht: Der S&P 500 liegt mit 6 984,58 unter deiner Nachkaufmarke 7 000; die nächste Marke 6 650 ist noch 4,8 % entfernt. Alphabet steht mit 266,59 $ unter beiden Stufen (285 und 268 $), das 52-Wochen-Tief liegt bei 262,07 $.",
+   "Nvidia: Mit 123,62 $ liegen beide oberen Stufen (132 und 126 $) unterschritten, die dritte Stufe 118 $ ist 4,5 % entfernt. Deine Bedingung eines sauber eingereichten 10-Q ist wegen der Ermittlungen und der Warnung zu internen Kontrollen weiterhin nicht erfüllt, die Stufen gelten also nicht als ausgelöst.",
+   "Bitcoin: BTC müsste noch rund 18 % bis zur ersten Stufe (36 500 $) fallen; bis zur nicht aufgeladenen Stufe 31 000 $ sind es etwa 30 %, also kein Nachladen bei Bitvavo nötig. Coinbase bleibt gesperrt (erst unter 35 000 $), Nike erst nach den Zahlen am Donnerstag. Grundsatz: nichts überstürzen, Limits arbeiten lassen."
+  ],
+  "asof": "2026-12-15T08:05:00+01:00",
+  "fx": 1.0737,
+  "news": [
+   "Bitcoin fällt über Nacht auf rund 44 400 $ (−6,4 %), Ethereum auf etwa 1 374 $ (−7 %); der Angst-und-Gier-Index sinkt auf 5 (extreme Angst). Gemeldet wurde zudem, dass rund 30 Mrd. $ in BTC von quantenanfälligen Adressen umgeschichtet wurden.",
+   "Der S&P 500 schloss gestern 1,15 % tiefer bei 6 984,58 und damit erstmals seit Längerem unter 7 000; Chipwerte führten den Abverkauf an, Nvidia fiel um 3,1 % auf 123,62 $ und damit auf ein 19-Monats-Tief (Ermittlungen zu China-Exporten, Zweifel an der Finanzierung von KI-Rechenzentren).",
+   "Oracle übertraf nach Börsenschluss die Erwartungen (Umsatz +38 %, Cloud-Infrastruktur +146 %, Auftragsbestand 638 Mrd. $). Die Fed hat letzte Woche auf 4,00–4,25 % erhöht, der Markt preist zu rund 85 % eine weitere Erhöhung im Januar ein.",
+   "Termine: Erzeugerpreise heute um 14:30 Uhr, Einzelhandelsumsätze am Mittwoch, Micron und Nike am Donnerstag nach US-Börsenschluss, dazu Zinsentscheide von EZB, Bank of England und Bank of Japan sowie der große Verfallstag am Freitag."
+  ],
   "note": "Automatisch aktualisiert von Claude.",
-  "fx": 1.0785,
   "prices": {
    "BTC": {
-    "p": 47480,
-    "c": -1.99
+    "c": -6.37,
+    "p": 44444
    },
    "ETH": {
-    "p": 1477.76,
-    "c": -0.64
-   },
-   "SOL": {
-    "p": 57.89,
-    "c": -0.31
-   },
-   "LINK": {
-    "p": 7.23,
-    "c": 0.6
-   },
-   "SPX": {
-    "p": 7066.17,
-    "c": 0.28
-   },
-   "NVDA": {
-    "p": 127.53,
-    "c": 1.56
+    "c": -7.03,
+    "p": 1373.74
    },
    "GOOGL": {
-    "p": 268.85,
-    "c": -1.15
+    "c": -0.84,
+    "p": 266.59
    },
-   "IONQ": {
-    "p": 29,
-    "c": -3.4
+   "NVDA": {
+    "c": -3.07,
+    "p": 123.62
+   },
+   "SOL": {
+    "c": -4,
+    "p": 55.39
+   },
+   "SPX": {
+    "c": -1.15,
+    "p": 6984.58
    }
   },
   "ranges": {
@@ -44,7 +48,7 @@
    },
    "GOOGL": {
     "hi": 408.61,
-    "lo": 262.35
+    "lo": 262.07
    },
    "HOOD": {
     "hi": 137.46,
@@ -60,24 +64,13 @@
    },
    "NVDA": {
     "hi": 243.37,
-    "lo": 124.5
+    "lo": 123.54
    },
    "RGTI": {
     "hi": 28.06,
     "lo": 6.87
    }
-  },
-  "news": [
-   "Bitcoin rutscht über Nacht auf rund 47 500 $ (−2,0 %); Spot-ETFs verloren am Freitag knapp 200 Mio. $, der Angst-und-Gier-Index steht bei 6 (extreme Angst). Ethereum hält sich bei rund 1 480 $.",
-   "US-Futures starteten am Sonntagabend freundlich (S&P 500 +0,45 %, Nasdaq 100 +0,5 %) nach zwei Verlustwochen; belastend bleiben die Ermittlungen mehrerer US-Behörden gegen Nvidia wegen Chips in China und Nvidias Warnung vor Schwächen in den internen Kontrollen.",
-   "Termine: Oracle-Zahlen heute nach US-Börsenschluss, Erzeugerpreise (Di.), Einzelhandelsumsätze (Mi.), Micron und Nike am Donnerstag nach Börsenschluss, dazu Zinsentscheide von EZB (Erhöhung erwartet), Bank of England und Bank of Japan sowie der große Verfallstag am Freitag."
-  ],
-  "analysis": [
-   "Stimmung: Krypto gibt die Wochenendgewinne wieder ab, die Angst ist auf einem Extremwert; die Aktien-Futures deuten eine leichte Erholung zum Wochenstart an, mehr nicht.",
-   "Alphabet und Nvidia: Alphabet steht mit 268,85 $ nur 0,3 % über deiner zweiten Stufe (268 $), beide Stufen sind praktisch erreicht. Nvidia liegt 1,2 % über 126 $; die Behördenermittlungen und die Warnung zu internen Kontrollen betreffen genau deine 10-Q-Bedingung, die ist derzeit nicht als erfüllt anzusehen.",
-   "Bitcoin und ETF: BTC müsste noch rund 23 % fallen bis zur ersten Stufe (36 500 $), bis zur nicht aufgeladenen Stufe 31 000 $ sind es über 50 %, also kein Nachladen bei Bitvavo nötig; Coinbase bleibt gesperrt. Der S&P 500 ist 0,9 % von der ETF-Nachkaufmarke 7 000 entfernt.",
-   "Im Blick: IonQ 7,4 % über dem Limit von 27 $; Nike erst nach den Zahlen am Donnerstag. Grundsatz bleibt: Limits stehen lassen, nicht auf einzelne Tage reagieren."
-  ]
+  }
  },
  "history": {
   "days": [
@@ -181,11 +174,11 @@
     "p": {
      "BTC": 47588,
      "ETH": 1460.73,
-     "SOL": 57.96,
+     "GOOGL": 268.85,
      "LINK": 7.28,
-     "SPX": 7066.17,
      "NVDA": 127.53,
-     "GOOGL": 268.85
+     "SOL": 57.96,
+     "SPX": 7066.17
     }
    },
    {
@@ -193,13 +186,13 @@
     "p": {
      "BTC": 48363,
      "ETH": 1486.46,
-     "SOL": 58.02,
-     "LINK": 7.26,
-     "ONDO": 0.2173,
-     "SPX": 7066.17,
-     "NVDA": 127.53,
      "GOOGL": 268.85,
-     "IONQ": 29
+     "IONQ": 29,
+     "LINK": 7.26,
+     "NVDA": 127.53,
+     "ONDO": 0.2173,
+     "SOL": 58.02,
+     "SPX": 7066.17
     }
    },
    {
@@ -207,12 +200,23 @@
     "p": {
      "BTC": 47480,
      "ETH": 1477.76,
-     "SOL": 57.89,
-     "LINK": 7.23,
-     "SPX": 7066.17,
-     "NVDA": 127.53,
      "GOOGL": 268.85,
-     "IONQ": 29
+     "IONQ": 29,
+     "LINK": 7.23,
+     "NVDA": 127.53,
+     "SOL": 57.89,
+     "SPX": 7066.17
+    }
+   },
+   {
+    "d": "2026-12-15",
+    "p": {
+     "BTC": 44444,
+     "ETH": 1373.74,
+     "SOL": 55.39,
+     "SPX": 6984.58,
+     "NVDA": 123.62,
+     "GOOGL": 266.59
     }
    }
   ]
