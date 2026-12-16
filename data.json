@@ -1,44 +1,31 @@
 {
  "briefing": {
-  "analysis": [
-   "Stimmung: Breiter Risikoabbau in Krypto und Tech bei extremer Angst und steigenden Zinserwartungen; das ist ein Umfeld, in dem Limits greifen, aber auch weiter fallende Kurse möglich sind.",
-   "ETF-Marke erreicht: Der S&P 500 liegt mit 6 984,58 unter deiner Nachkaufmarke 7 000; die nächste Marke 6 650 ist noch 4,8 % entfernt. Alphabet steht mit 266,59 $ unter beiden Stufen (285 und 268 $), das 52-Wochen-Tief liegt bei 262,07 $.",
-   "Nvidia: Mit 123,62 $ liegen beide oberen Stufen (132 und 126 $) unterschritten, die dritte Stufe 118 $ ist 4,5 % entfernt. Deine Bedingung eines sauber eingereichten 10-Q ist wegen der Ermittlungen und der Warnung zu internen Kontrollen weiterhin nicht erfüllt, die Stufen gelten also nicht als ausgelöst.",
-   "Bitcoin: BTC müsste noch rund 18 % bis zur ersten Stufe (36 500 $) fallen; bis zur nicht aufgeladenen Stufe 31 000 $ sind es etwa 30 %, also kein Nachladen bei Bitvavo nötig. Coinbase bleibt gesperrt (erst unter 35 000 $), Nike erst nach den Zahlen am Donnerstag. Grundsatz: nichts überstürzen, Limits arbeiten lassen."
-  ],
-  "asof": "2026-12-15T08:05:00+01:00",
-  "fx": 1.0737,
-  "news": [
-   "Bitcoin fällt über Nacht auf rund 44 400 $ (−6,4 %), Ethereum auf etwa 1 374 $ (−7 %); der Angst-und-Gier-Index sinkt auf 5 (extreme Angst). Gemeldet wurde zudem, dass rund 30 Mrd. $ in BTC von quantenanfälligen Adressen umgeschichtet wurden.",
-   "Der S&P 500 schloss gestern 1,15 % tiefer bei 6 984,58 und damit erstmals seit Längerem unter 7 000; Chipwerte führten den Abverkauf an, Nvidia fiel um 3,1 % auf 123,62 $ und damit auf ein 19-Monats-Tief (Ermittlungen zu China-Exporten, Zweifel an der Finanzierung von KI-Rechenzentren).",
-   "Oracle übertraf nach Börsenschluss die Erwartungen (Umsatz +38 %, Cloud-Infrastruktur +146 %, Auftragsbestand 638 Mrd. $). Die Fed hat letzte Woche auf 4,00–4,25 % erhöht, der Markt preist zu rund 85 % eine weitere Erhöhung im Januar ein.",
-   "Termine: Erzeugerpreise heute um 14:30 Uhr, Einzelhandelsumsätze am Mittwoch, Micron und Nike am Donnerstag nach US-Börsenschluss, dazu Zinsentscheide von EZB, Bank of England und Bank of Japan sowie der große Verfallstag am Freitag."
-  ],
+  "asof": "2026-12-16T07:45:00+01:00",
   "note": "Automatisch aktualisiert von Claude.",
   "prices": {
    "BTC": {
-    "c": -6.37,
-    "p": 44444
+    "p": 44957,
+    "c": 1.3
    },
    "ETH": {
-    "c": -7.03,
-    "p": 1373.74
-   },
-   "GOOGL": {
-    "c": -0.84,
-    "p": 266.59
-   },
-   "NVDA": {
-    "c": -3.07,
-    "p": 123.62
+    "p": 1409,
+    "c": 2.7
    },
    "SOL": {
-    "c": -4,
-    "p": 55.39
+    "p": 55.93,
+    "c": 1.5
    },
    "SPX": {
-    "c": -1.15,
-    "p": 6984.58
+    "p": 6893.46,
+    "c": -1.3
+   },
+   "NVDA": {
+    "p": 119.13,
+    "c": -3.63
+   },
+   "GOOGL": {
+    "p": 262.57,
+    "c": -1.51
    }
   },
   "ranges": {
@@ -64,13 +51,25 @@
    },
    "NVDA": {
     "hi": 243.37,
-    "lo": 123.54
+    "lo": 119.13
    },
    "RGTI": {
     "hi": 28.06,
     "lo": 6.87
    }
-  }
+  },
+  "news": [
+   "Heiße Erzeugerpreise: Die Kern-PPI stieg im November um 0,4 % (erwartet 0,2 %), die Rendite zehnjähriger US-Anleihen liegt bei rund 4,84 %. Der S&P 500 fiel um 1,3 % auf 6 893,46 Punkte, der tiefste Schluss seit April; der Dow verlor 786 Punkte.",
+   "Nvidia gab um 3,6 % auf 119,13 $ nach, ein neues 52-Wochen-Tief; Alphabet schloss 1,5 % tiefer bei 262,57 $, knapp über seinem Jahrestief. Oracle stieg nach starken Zahlen um fast 10 %.",
+   "Krypto stabilisiert sich leicht: Bitcoin pendelte über Nacht zwischen rund 43 700 und 45 800 $ und steht bei etwa 45 000 $, Ethereum bei rund 1 409 $; der Angst-und-Gier-Index liegt bei 6 (extreme Angst). Geopolitisch belastet die Eskalation um die US-Seeblockade gegen Iran.",
+   "Termine: Einzelhandelsumsätze heute um 14:30 Uhr, EZB-Zinsentscheid am Donnerstag um 14:15 Uhr, Micron und Nike am Donnerstag nach US-Börsenschluss, dazu Bank of England, Bank of Japan und der große Verfallstag am Freitag. Der Markt preist zu rund 85 % eine weitere Fed-Erhöhung im Januar ein."
+  ],
+  "analysis": [
+   "Stimmung: Steigende Zinserwartungen drücken Aktien weiter, Krypto hält sich nach dem Absturz vom Montag knapp über 44 000 $; die Lage bleibt angespannt, weitere Tiefs sind möglich.",
+   "Nvidia fast an Stufe 3: Mit 119,13 $ liegt Nvidia nur noch rund 1 % über deiner dritten Stufe 118 $. Deine Bedingung eines sauber eingereichten 10-Q ist weiterhin nicht erfüllt, die Stufen gelten also nicht als ausgelöst.",
+   "ETF und Alphabet: Der S&P 500 steht mit 6 893 Punkten 3,5 % über deiner zweiten Nachkaufmarke 6 650. Alphabet notiert mit 262,57 $ unter beiden Stufen (285 und 268 $) und nur 0,2 % über dem 52-Wochen-Tief.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 19 %, bis zur nicht aufgeladenen Stufe 31 000 $ etwa 31 %, also kein Nachladen bei Bitvavo nötig. Coinbase bleibt gesperrt (erst unter 35 000 $), Nike erst nach den Zahlen am Donnerstag. Grundsatz: nichts überstürzen."
+  ]
  },
  "history": {
   "days": [
@@ -213,10 +212,21 @@
     "p": {
      "BTC": 44444,
      "ETH": 1373.74,
-     "SOL": 55.39,
-     "SPX": 6984.58,
+     "GOOGL": 266.59,
      "NVDA": 123.62,
-     "GOOGL": 266.59
+     "SOL": 55.39,
+     "SPX": 6984.58
+    }
+   },
+   {
+    "d": "2026-12-16",
+    "p": {
+     "BTC": 44957,
+     "ETH": 1409,
+     "SOL": 55.93,
+     "SPX": 6893.46,
+     "NVDA": 119.13,
+     "GOOGL": 262.57
     }
    }
   ]
