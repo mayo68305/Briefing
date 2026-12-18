@@ -1,37 +1,38 @@
 {
  "briefing": {
-  "asof": "2026-12-17T07:55:00+01:00",
+  "asof": "2026-12-18T07:45:00+01:00",
   "note": "Automatisch aktualisiert von Claude.",
+  "fx": 1.073,
   "prices": {
    "BTC": {
-    "p": 45039,
-    "c": 0.3
+    "p": 44752,
+    "c": -0.6
    },
    "ETH": {
-    "p": 1394.14,
-    "c": -0.35
+    "p": 1427.93,
+    "c": 2.5
+   },
+   "LINK": {
+    "p": 7.59,
+    "c": 4.2
    },
    "SPX": {
-    "p": 6974.08,
-    "c": 1.17
+    "p": 7196.6,
+    "c": 3.19
    },
    "NVDA": {
-    "p": 123.28,
-    "c": 3.4
-   },
-   "GOOGL": {
-    "p": 266.01,
-    "c": 1.31
+    "p": 137.77,
+    "c": 11.75
    },
    "NKE": {
-    "p": 33.59,
-    "c": -0.62
+    "p": 34.01,
+    "c": 1.3
    }
   },
   "ranges": {
    "COIN": {
     "hi": 278.2,
-    "lo": 90.32
+    "lo": 84.7
    },
    "GOOGL": {
     "hi": 408.61,
@@ -59,16 +60,16 @@
    }
   },
   "news": [
-   "Erholung an der Wall Street: Der S&P 500 stieg um 1,2 % auf 6 974 Punkte, der Nasdaq um 1,5 %. Chipwerte führten nach Berichten über erweiterte KI-Chip-Exporte nach China; Micron legte nach einem 8,5-Mrd.-$-Speicherdeal mit Apple fast 8 % zu, AMD über 9 %.",
-   "Nvidia markierte zunächst ein neues 52-Wochen-Tief bei 118,25 $ und schloss dann 3,4 % fester bei 123,28 $. Die US-Einzelhandelsumsätze für November waren wie erwartet unverändert; die Rendite zehnjähriger Anleihen stieg dennoch auf rund 4,90 %, Brent-Öl um 3,6 % auf 86 $, der Dollar notiert nahe Jahreshoch.",
-   "Krypto seitwärts: Bitcoin schwankte über Nacht zwischen rund 42 500 und 45 300 $ und steht bei etwa 45 000 $, Ethereum bei rund 1 394 $. Der Angst-und-Gier-Index liegt bei 8 (extreme Angst), aus US-Bitcoin-ETFs flossen zuletzt über 1 Mrd. $ ab. Robinhood hat eine nationale Treuhandbank-Lizenz für Krypto-Verwahrung beantragt.",
-   "Termine heute: EZB-Zinsentscheid um 14:15 Uhr (eine Erhöhung auf 2,75 % gilt als nahezu sicher), dazu die Bank of England; Nike legt nach US-Börsenschluss Quartalszahlen vor (erwartet: Umsatz rund −11 %, Gewinn je Aktie rund −27 %). Freitag folgen Bank of Japan und großer Verfallstag."
+   "Kräftige Erholung an der Wall Street: Der S&P 500 stieg um 3,2 % auf 7 196,60 Punkte, der Nasdaq um 4,1 %, der Dow um über 1 000 Punkte. Nvidia sprang um 11,75 % auf 137,77 $, getragen von Chip-Hoffnungen nach einer Senatsanhörung ohne neue Hiobsbotschaften, Berichten über eine Chip-Kooperation zwischen USA und China und einer geplanten Anthropic-Finanzierung von rund 17 Mrd. $ für Nvidia-Chips. Alphabet legte rund 5 % zu, Robinhood rund 11 %, auch Quantenwerte wie IonQ und Rigetti zogen deutlich an.",
+   "Nike verfehlte die Erwartungen: Umsatz 11,0 Mrd. $ (−11 %, erwartet rund 11,1 Mrd.), Gewinn je Aktie 0,37 $ (erwartet 0,39 $), China −29 %; der Ausblick für das Gesamtjahr wurde aber bestätigt. Die Aktie schloss 1,3 % fester bei 34,01 $ und gab nachbörslich rund 2–3 % auf etwa 33,30 $ nach.",
+   "Notenbanken: Die EZB erhöhte den Einlagensatz wie erwartet auf 2,75 %, die Bank of England hielt bei 4 %, und die Bank of Japan hob heute Nacht auf 1,5 % an (höchster Stand seit 31 Jahren). Der Euro steht bei rund 1,073 $. Krypto zieht nicht mit: Bitcoin hält sich um 44 750 $, aus US-Bitcoin-ETFs flossen den fünften Tag in Folge Gelder ab, der Angst-und-Gier-Index steht bei 8 (extreme Angst).",
+   "Termine heute: großer Verfallstag an den Terminbörsen, um 10 Uhr die Bundesbank-Prognose und um 16 Uhr die US-Verbraucherstimmung der Uni Michigan."
   ],
   "analysis": [
-   "Stimmung: Aktien haben sich nach dem Tief vom Dienstag gefangen, das Umfeld bleibt mit steigenden Renditen, starkem Dollar und extremer Krypto-Angst aber angespannt; eine Tagesbewegung ist noch keine Wende.",
-   "Nike im Blick: Mit 33,59 $ liegt Nike nur noch 1,8 % über deiner ersten Stufe 33 $. Deine Regel gilt erst nach den Zahlen heute Abend; je nach Reaktion kann Stufe 1 oder sogar 30 $ morgen erreicht sein, also erst die Zahlen abwarten.",
-   "Nvidia und ETF: Nvidia war mit 118,25 $ im Tagestief nur 0,2 % über deiner Stufe 3 (118 $), steht jetzt aber wieder 4,5 % darüber; die 10-Q-Bedingung ist weiter nicht erfüllt. Der S&P 500 bleibt mit 6 974 knapp unter deiner ersten Nachkaufmarke 7 000 und 4,9 % über 6 650; Alphabet (266 $) notiert unter beiden Stufen 285 und 268 $.",
-   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 19 %, bis zur nicht aufgeladenen Stufe 31 000 $ etwa 31 %, kein Nachladen bei Bitvavo nötig. Coinbase bleibt gesperrt (erst unter 35 000 $). Grundsatz: nichts überstürzen."
+   "Stimmung: Aktien haben mit dem stärksten Tag seit Wochen klar gedreht, Krypto hängt dagegen weiter in extremer Angst fest; das Umfeld mit steigenden Leitzinsen weltweit bleibt anspruchsvoll, ein Tag ist noch kein Trend.",
+   "Nike im Blick: Die Zahlen sind jetzt da, damit gilt deine Regel. Nachbörslich notiert Nike bei rund 33,30 $, also weniger als 1 % über deiner ersten Stufe 33 $; Stufe 2 liegt bei 30 $. Entscheidend ist die Reaktion zur US-Eröffnung um 15:30 Uhr, nicht der nachbörsliche Handel.",
+   "Nvidia, Alphabet und ETF: Nvidia steht mit 137,77 $ wieder rund 4 % über deiner Stufe 1 (132 $), die 10-Q-Bedingung ist weiter nicht erfüllt. Alphabet liegt nach dem Plus von rund 5 % zwischen deinen Stufen 268 und 285 $. Der S&P 500 ist mit 7 197 wieder 2,8 % über deiner ersten Nachkaufmarke 7 000.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 18 %, bis zur nicht aufgeladenen Stufe 31 000 $ etwa 31 %, kein Nachladen bei Bitvavo nötig. Coinbase bleibt gesperrt (erst unter 35 000 $). Grundsatz: nichts überstürzen."
   ]
  },
  "history": {
@@ -234,10 +235,21 @@
     "p": {
      "BTC": 45039,
      "ETH": 1394.14,
-     "SPX": 6974.08,
-     "NVDA": 123.28,
      "GOOGL": 266.01,
-     "NKE": 33.59
+     "NKE": 33.59,
+     "NVDA": 123.28,
+     "SPX": 6974.08
+    }
+   },
+   {
+    "d": "2026-12-18",
+    "p": {
+     "BTC": 44752,
+     "ETH": 1427.93,
+     "LINK": 7.59,
+     "SPX": 7196.6,
+     "NVDA": 137.77,
+     "NKE": 34.01
     }
    }
   ]
