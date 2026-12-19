@@ -1,32 +1,44 @@
 {
  "briefing": {
-  "asof": "2026-12-18T07:45:00+01:00",
+  "asof": "2026-12-19T09:00:00+01:00",
   "note": "Automatisch aktualisiert von Claude.",
-  "fx": 1.073,
+  "fx": 1.0704,
   "prices": {
    "BTC": {
-    "p": 44752,
-    "c": -0.6
+    "p": 46935,
+    "c": 4.9
    },
    "ETH": {
-    "p": 1427.93,
-    "c": 2.5
+    "p": 1557.9,
+    "c": 8.9
+   },
+   "SOL": {
+    "p": 60.01,
+    "c": 7.85
    },
    "LINK": {
-    "p": 7.59,
-    "c": 4.2
+    "p": 7.99,
+    "c": 4.9
    },
    "SPX": {
-    "p": 7196.6,
-    "c": 3.19
+    "p": 7301.33,
+    "c": 1.46
    },
    "NVDA": {
-    "p": 137.77,
-    "c": 11.75
+    "p": 141.22,
+    "c": 2.5
+   },
+   "IONQ": {
+    "p": 36.72,
+    "c": 11.1
+   },
+   "RGTI": {
+    "p": 13.21,
+    "c": 17.42
    },
    "NKE": {
-    "p": 34.01,
-    "c": 1.3
+    "p": 31.75,
+    "c": -6.64
    }
   },
   "ranges": {
@@ -47,8 +59,8 @@
     "lo": 20.28
    },
    "NKE": {
-    "hi": 69.14,
-    "lo": 31.97
+    "hi": 68.49,
+    "lo": 31.71
    },
    "NVDA": {
     "hi": 243.37,
@@ -60,16 +72,16 @@
    }
   },
   "news": [
-   "Kräftige Erholung an der Wall Street: Der S&P 500 stieg um 3,2 % auf 7 196,60 Punkte, der Nasdaq um 4,1 %, der Dow um über 1 000 Punkte. Nvidia sprang um 11,75 % auf 137,77 $, getragen von Chip-Hoffnungen nach einer Senatsanhörung ohne neue Hiobsbotschaften, Berichten über eine Chip-Kooperation zwischen USA und China und einer geplanten Anthropic-Finanzierung von rund 17 Mrd. $ für Nvidia-Chips. Alphabet legte rund 5 % zu, Robinhood rund 11 %, auch Quantenwerte wie IonQ und Rigetti zogen deutlich an.",
-   "Nike verfehlte die Erwartungen: Umsatz 11,0 Mrd. $ (−11 %, erwartet rund 11,1 Mrd.), Gewinn je Aktie 0,37 $ (erwartet 0,39 $), China −29 %; der Ausblick für das Gesamtjahr wurde aber bestätigt. Die Aktie schloss 1,3 % fester bei 34,01 $ und gab nachbörslich rund 2–3 % auf etwa 33,30 $ nach.",
-   "Notenbanken: Die EZB erhöhte den Einlagensatz wie erwartet auf 2,75 %, die Bank of England hielt bei 4 %, und die Bank of Japan hob heute Nacht auf 1,5 % an (höchster Stand seit 31 Jahren). Der Euro steht bei rund 1,073 $. Krypto zieht nicht mit: Bitcoin hält sich um 44 750 $, aus US-Bitcoin-ETFs flossen den fünften Tag in Folge Gelder ab, der Angst-und-Gier-Index steht bei 8 (extreme Angst).",
-   "Termine heute: großer Verfallstag an den Terminbörsen, um 10 Uhr die Bundesbank-Prognose und um 16 Uhr die US-Verbraucherstimmung der Uni Michigan."
+   "Wall Street legte den dritten Tag in Folge zu: Der S&P 500 stieg am Freitag um 1,46 % auf 7 301 Punkte, der Nasdaq um 1,9 %, der Dow um 1,2 %. Nvidia kletterte um weitere 2,5 % auf 141,22 $, Quantenwerte sprangen kräftig (Rigetti +17 % auf 13,21 $, IonQ rund +11 %). Micron fiel trotz Rekordzahlen wegen eines schwächeren Ausblicks um 6 %, die US-Verbraucherstimmung erreichte ein Zehnmonatshoch, die 10-jährige US-Rendite steht bei fast 5 %.",
+   "Nike stürzte nach den Quartalszahlen um 6,6 % auf 31,75 $ ab und markierte bei 31,71 $ ein neues 52-Wochen-Tief; belastend waren der Umsatzrückgang um 11 %, das China-Minus von 29 % und Berichte über einen Einstellungsstopp.",
+   "Krypto erholt sich über Nacht deutlich: Bitcoin steigt um rund 5 % auf etwa 46 900 $, Ether um rund 9 % auf 1 558 $, Solana um rund 8 % auf 60 $. Die Stimmung bleibt aber in extremer Angst (Angst-und-Gier-Index 15). Der Euro steht bei 1,070 $.",
+   "Kommende Woche (verkürzt durch Weihnachten): Am Montag greifen die Index-Umstellungen bei S&P 500 und Nasdaq-100, am Mittwoch kommen US-Inflationsdaten (PCE) und BIP, am Donnerstag die Arbeitslosenanträge; am 25. Dezember bleiben die US-Börsen geschlossen."
   ],
   "analysis": [
-   "Stimmung: Aktien haben mit dem stärksten Tag seit Wochen klar gedreht, Krypto hängt dagegen weiter in extremer Angst fest; das Umfeld mit steigenden Leitzinsen weltweit bleibt anspruchsvoll, ein Tag ist noch kein Trend.",
-   "Nike im Blick: Die Zahlen sind jetzt da, damit gilt deine Regel. Nachbörslich notiert Nike bei rund 33,30 $, also weniger als 1 % über deiner ersten Stufe 33 $; Stufe 2 liegt bei 30 $. Entscheidend ist die Reaktion zur US-Eröffnung um 15:30 Uhr, nicht der nachbörsliche Handel.",
-   "Nvidia, Alphabet und ETF: Nvidia steht mit 137,77 $ wieder rund 4 % über deiner Stufe 1 (132 $), die 10-Q-Bedingung ist weiter nicht erfüllt. Alphabet liegt nach dem Plus von rund 5 % zwischen deinen Stufen 268 und 285 $. Der S&P 500 ist mit 7 197 wieder 2,8 % über deiner ersten Nachkaufmarke 7 000.",
-   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 18 %, bis zur nicht aufgeladenen Stufe 31 000 $ etwa 31 %, kein Nachladen bei Bitvavo nötig. Coinbase bleibt gesperrt (erst unter 35 000 $). Grundsatz: nichts überstürzen."
+   "Stimmung: Aktien setzen die Erholung fort, Krypto zieht über Nacht endlich mit; die Angst im Kryptomarkt ist aber weiter extrem und die hohen Anleiherenditen bleiben ein Gegenwind, ein Wochenende reicht nicht für eine Trendwende.",
+   "Nike – Limit erreicht: Mit 31,75 $ liegt Nike unter deiner ersten Stufe 33 $, und die Bedingung „erst nach den Zahlen“ ist erfüllt. Stufe 2 bei 30 $ ist nur noch rund 5,5 % entfernt. Die Zahlen waren schwach (China, Margen, Einstellungsstopp), der Gesamtjahresausblick wurde aber bestätigt; ob du Stufe 1 umsetzt, entscheidest du am Montag mit Ruhe, nicht aus dem Kursrutsch heraus.",
+   "Nvidia, Quanten und ETF: Nvidia steht mit 141,22 $ rund 7 % über deiner Stufe 1 (132 $), die 10-Q-Bedingung ist weiter nicht erfüllt. IonQ (36,72 $) und Rigetti (13,21 $) sind nach dem Sprung weit von deinen Stufen 27 $ bzw. 9,5 $ entfernt. Der S&P 500 liegt 4,3 % über deiner ersten Nachkaufmarke 7 000.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen jetzt rund 22 %, bis zur nicht aufgeladenen Stufe 31 000 $ etwa 34 %; kein Nachladen bei Bitvavo nötig, Coinbase bleibt gesperrt (erst unter 35 000 $). Grundsatz: nichts überstürzen."
   ]
  },
  "history": {
@@ -247,9 +259,23 @@
      "BTC": 44752,
      "ETH": 1427.93,
      "LINK": 7.59,
-     "SPX": 7196.6,
+     "NKE": 34.01,
      "NVDA": 137.77,
-     "NKE": 34.01
+     "SPX": 7196.6
+    }
+   },
+   {
+    "d": "2026-12-19",
+    "p": {
+     "BTC": 46935,
+     "ETH": 1557.9,
+     "SOL": 60.01,
+     "LINK": 7.99,
+     "SPX": 7301.33,
+     "NVDA": 141.22,
+     "IONQ": 36.72,
+     "RGTI": 13.21,
+     "NKE": 31.75
     }
    }
   ]
