@@ -1,27 +1,28 @@
 {
  "briefing": {
-  "asof": "2026-12-20T09:00:00+01:00",
+  "asof": "2026-12-21T08:00:00+01:00",
   "note": "Automatisch aktualisiert von Claude.",
   "fx": 1.0704,
   "prices": {
    "BTC": {
-    "p": 46439,
-    "c": -1.1
+    "p": 45750,
+    "c": -1.4
    },
    "ETH": {
-    "p": 1543.5,
-    "c": -1.3
+    "p": 1513,
+    "c": -2.1
    },
    "SOL": {
-    "p": 59.47,
-    "c": -1.1
+    "p": 59.2,
+    "c": -1.3
    },
    "LINK": {
-    "p": 7.87,
-    "c": -1.8
+    "p": 7.8,
+    "c": -0.5
    },
    "ONDO": {
-    "p": 0.2187
+    "p": 0.1889,
+    "c": -13.9
    },
    "SPX": {
     "p": 7301.33,
@@ -87,39 +88,16 @@
    }
   },
   "news": [
-   "Krypto gibt am Wochenende einen Teil der Freitagsgewinne ab: Bitcoin fällt um rund 1 % auf etwa 46 400 $ und ist damit wieder unter 47 000 $, Ether steht bei rund 1 544 $, Solana bei 59,5 $. Die Stimmung bleibt in extremer Angst (Angst-und-Gier-Index 13), zuletzt wurden rund 23 Mrd. $ an offenen Terminpositionen abgebaut.",
-   "Die Aktienmärkte haben am Freitag (großer Verfallstag) den dritten Gewinntag in Folge geschafft: S&P 500 +1,46 % auf 7 301 Punkte, auf Wochensicht +3,3 %, Nasdaq +5,5 %. Alphabet schloss bei 282,49 $ (+0,9 %), Coinbase bei 93,67 $, Robinhood bei rund 73 $.",
-   "Ab Montag ist Anthropic Mitglied im Nasdaq-100 (Rekordschluss am Freitag 155,07 $); Berichten zufolge verhandelt das Unternehmen über rund 17 Mrd. $ Kredit für Nvidia-Chips.",
-   "Kurze Weihnachtswoche: Mittwoch US-Inflationsdaten (PCE) und dritte BIP-Schätzung, Donnerstag schließt die Wall Street schon um 19 Uhr deutscher Zeit, am Freitag (25.12.) bleibt sie zu."
+   "Krypto bleibt über Nacht schwach: Bitcoin fällt um rund 1,4 % auf etwa 45 750 $ (Spanne 24 h: 45 460 bis 47 280 $), Ether verliert gut 2 % auf rund 1 513 $, Solana steht bei 59,2 $. Ondo bricht ohne erkennbaren Projektanlass um rund 14 % auf 0,19 $ ein. Der Angst-und-Gier-Index liegt bei 14 (extreme Angst); die Bitcoin-ETFs hatten am Donnerstag erstmals nach sechs Abflusstagen wieder leichte Zuflüsse.",
+   "Aktien starten freundlich in die Weihnachtswoche: Der S&P-500-Future liegt rund 0,3 % im Plus, der Nasdaq-100-Future gut 0,5 %, Asien zieht kräftig an (Taiwan +2,9 %, Nikkei +1,3 %). Am Terminmarkt gilt eine Zinserhöhung der Fed im Januar als sehr wahrscheinlich, zudem stützen Angriffe auf Tanker im Nahen Osten den Ölpreis.",
+   "Heute vor US-Börsenstart wird der Nasdaq-100-Umbau wirksam (Anthropic neu im Index). Mittwoch folgen PCE-Inflation und dritte BIP-Schätzung, Donnerstag schließt die Wall Street früh um 19 Uhr, am Freitag bleibt sie zu."
   ],
   "analysis": [
-   "Stimmung: Aktien sind zum Jahresende klar im Erholungsmodus, Krypto hängt hinterher und bleibt in extremer Angst; Bitcoin notiert unter allen wichtigen Durchschnittslinien, der Trend ist weiter abwärts gerichtet.",
-   "Limits erreicht: Nike liegt mit 31,75 $ unter deiner Stufe 1 (33 $), die Bedingung nach den Zahlen ist erfüllt, Stufe 2 (30 $) ist 5,5 % entfernt. Neu: Alphabet steht mit 282,49 $ knapp unter deiner Stufe 1 (285 $), Stufe 2 (268 $) liegt 5 % tiefer. Beide in Ruhe am Montag prüfen, nicht hektisch.",
-   "Im Blick: Nvidia (141,22 $) ist 6,5 % über Stufe 1 (132 $), 10-Q-Bedingung weiter offen; IonQ und Rigetti sind nach dem Quantensprung weit über 27 $ bzw. 9,5 $; Robinhood 15 % über 62 $; der S&P 500 liegt 4,1 % über deiner Nachkaufmarke 7 000.",
-   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 21 %, bis zur nicht aufgeladenen Stufe 31 000 $ etwa 33 %; kein Nachladen bei Bitvavo nötig, Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht."
-  ],
-  "review": {
-   "title": "Wochenanalyse",
-   "kicker": "KW 51 · Rückblick und Ausblick",
-   "perf": {
-    "SPX": 3.33,
-    "NVDA": 10.7,
-    "GOOGL": 5.1,
-    "IONQ": 26.6,
-    "BTC": -4.0,
-    "ETH": 4.0,
-    "SOL": 2.5,
-    "LINK": 8.3,
-    "ONDO": 0.7
-   },
-   "points": [
-    "Die Woche war zweigeteilt: Nach einem schwachen Start mit dem S&P 500 unter 6 900 Punkten drehten Aktien ab Mittwoch kräftig nach oben und schlossen 3,3 % im Plus, Nvidia gewann gut 10 %, IonQ über 25 %.",
-    "Krypto konnte nicht mithalten: Bitcoin verlor auf Wochensicht rund 4 % und pendelt zwischen 44 000 und 47 000 $, während Ether, Solana und Chainlink leicht zulegten; die extreme Angst hält an.",
-    "Der Ausreißer nach unten war Nike: Die Quartalszahlen mit 11 % Umsatzrückgang und schwachem China-Geschäft drückten die Aktie auf ein 52-Wochen-Tief, damit ist deine Stufe 1 erreicht; Alphabet liegt ebenfalls knapp unter seiner ersten Stufe.",
-    "Nächste Woche ist durch Weihnachten kurz und meist dünn gehandelt: Wichtig sind die PCE-Inflationsdaten und das BIP am Mittwoch, dazu die Index-Umstellung zum Montag; die hohen Anleiherenditen nahe 5 % bleiben der größte Gegenwind für teure Tech-Werte.",
-    "Plan für die Woche: Nike und Alphabet nach deinen Stufen in Ruhe bewerten, statt auf die Stimmung zu reagieren; bei Nvidia weiter auf das 10-Q warten; Bitcoin-Stufen stehen, solange BTC über 36 500 $ bleibt, ist nichts zu tun."
-   ]
-  }
+   "Stimmung: Aktien bleiben nach der stärksten Drei-Tage-Serie seit rund zwei Jahren im Erholungsmodus, Krypto hängt mit extremer Angst und fallendem Bitcoin weiter hinterher; Ondo zeigt mit −14 % über Nacht, wie dünn der Altcoin-Markt gerade ist.",
+   "Limits erreicht: Nike (31,75 $) liegt unter deiner Stufe 1 (33 $), die Bedingung nach den Zahlen ist erfüllt, Stufe 2 (30 $) ist 5,5 % entfernt. Alphabet (282,49 $) steht knapp unter Stufe 1 (285 $), Stufe 2 (268 $) liegt rund 5 % tiefer. Beides heute in Ruhe nach Plan prüfen, nicht aus der Morgenstimmung heraus.",
+   "Im Blick: Nvidia (141,22 $) ist 6,5 % über Stufe 1 (132 $), das 10-Q bleibt Bedingung; IonQ und Rigetti stehen weit über 27 $ bzw. 9,5 $, Robinhood rund 15 % über 62 $; der S&P 500 liegt 4,3 % über deiner Nachkaufmarke 7 000. Wegen der erwarteten Fed-Zinserhöhung ist das PCE am Mittwoch der wichtigste Termin der Woche.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 20 %, bis zur nicht aufgeladenen Stufe 31 000 $ etwa 32 %; kein Nachladen bei Bitvavo nötig, Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht."
+  ]
  },
  "history": {
   "days": [
@@ -319,10 +297,28 @@
     "d": "2026-12-20",
     "p": {
      "BTC": 46439,
+     "COIN": 93.67,
      "ETH": 1543.5,
-     "SOL": 59.47,
+     "GOOGL": 282.49,
+     "HOOD": 73.14,
+     "IONQ": 36.72,
      "LINK": 7.87,
+     "NKE": 31.75,
+     "NVDA": 141.22,
      "ONDO": 0.2187,
+     "RGTI": 13.21,
+     "SOL": 59.47,
+     "SPX": 7301.33
+    }
+   },
+   {
+    "d": "2026-12-21",
+    "p": {
+     "BTC": 45750,
+     "ETH": 1513,
+     "SOL": 59.2,
+     "LINK": 7.8,
+     "ONDO": 0.1889,
      "SPX": 7301.33,
      "NVDA": 141.22,
      "IONQ": 36.72,
