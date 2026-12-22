@@ -1,102 +1,103 @@
 {
  "briefing": {
-  "asof": "2026-12-21T08:00:00+01:00",
+  "asof": "2026-12-22T07:47:58+01:00",
   "note": "Automatisch aktualisiert von Claude.",
-  "fx": 1.0704,
+  "fx": 1.0689,
   "prices": {
    "BTC": {
-    "p": 45750,
-    "c": -1.4
+    "p": 44851,
+    "c": -2.0
    },
    "ETH": {
-    "p": 1513,
-    "c": -2.1
+    "p": 1458.79,
+    "c": -3.3
    },
    "SOL": {
-    "p": 59.2,
-    "c": -1.3
+    "p": 56.84,
+    "c": -4.2
    },
    "LINK": {
-    "p": 7.8,
-    "c": -0.5
+    "p": 7.53,
+    "c": -3.6
    },
    "ONDO": {
-    "p": 0.1889,
-    "c": -13.9
+    "p": 0.149,
+    "c": -20.5
    },
    "SPX": {
-    "p": 7301.33,
-    "c": 1.46
+    "p": 7349.16,
+    "c": 0.66
    },
    "NVDA": {
-    "p": 141.22,
-    "c": 2.5
-   },
-   "IONQ": {
-    "p": 36.72,
-    "c": 11.1
+    "p": 141.44,
+    "c": 0.16
    },
    "GOOGL": {
-    "p": 282.49,
-    "c": 0.92
+    "p": 290.16,
+    "c": 2.72
+   },
+   "IONQ": {
+    "p": 35.94,
+    "c": -2.12
    },
    "RGTI": {
-    "p": 13.21,
-    "c": 17.42
+    "p": 12.82,
+    "c": -2.95
    },
    "NKE": {
-    "p": 31.75,
-    "c": -6.64
+    "p": 32.3,
+    "c": 1.73
    },
    "HOOD": {
-    "p": 73.14,
-    "c": 0.98
+    "p": 75.51,
+    "c": 3.24
    },
    "COIN": {
-    "p": 93.67,
-    "c": 0.86
+    "p": 97.19,
+    "c": 3.76
    }
   },
   "ranges": {
-   "COIN": {
-    "hi": 278.2,
-    "lo": 84.7
-   },
-   "GOOGL": {
-    "hi": 408.61,
-    "lo": 262.07
-   },
-   "HOOD": {
-    "hi": 137.46,
-    "lo": 61.26
+   "NVDA": {
+    "lo": 118.25,
+    "hi": 243.37
    },
    "IONQ": {
-    "hi": 73.65,
-    "lo": 20.28
+    "lo": 20.28,
+    "hi": 73.65
    },
-   "NKE": {
-    "hi": 68.49,
-    "lo": 31.71
-   },
-   "NVDA": {
-    "hi": 243.37,
-    "lo": 118.25
+   "GOOGL": {
+    "lo": 259.0,
+    "hi": 408.61
    },
    "RGTI": {
-    "hi": 28.06,
-    "lo": 6.87
+    "lo": 6.87,
+    "hi": 28.06
+   },
+   "NKE": {
+    "lo": 31.33,
+    "hi": 68.49
+   },
+   "HOOD": {
+    "lo": 61.26,
+    "hi": 126.74
+   },
+   "COIN": {
+    "lo": 84.7,
+    "hi": 263.07
    }
   },
   "news": [
-   "Krypto bleibt über Nacht schwach: Bitcoin fällt um rund 1,4 % auf etwa 45 750 $ (Spanne 24 h: 45 460 bis 47 280 $), Ether verliert gut 2 % auf rund 1 513 $, Solana steht bei 59,2 $. Ondo bricht ohne erkennbaren Projektanlass um rund 14 % auf 0,19 $ ein. Der Angst-und-Gier-Index liegt bei 14 (extreme Angst); die Bitcoin-ETFs hatten am Donnerstag erstmals nach sechs Abflusstagen wieder leichte Zuflüsse.",
-   "Aktien starten freundlich in die Weihnachtswoche: Der S&P-500-Future liegt rund 0,3 % im Plus, der Nasdaq-100-Future gut 0,5 %, Asien zieht kräftig an (Taiwan +2,9 %, Nikkei +1,3 %). Am Terminmarkt gilt eine Zinserhöhung der Fed im Januar als sehr wahrscheinlich, zudem stützen Angriffe auf Tanker im Nahen Osten den Ölpreis.",
-   "Heute vor US-Börsenstart wird der Nasdaq-100-Umbau wirksam (Anthropic neu im Index). Mittwoch folgen PCE-Inflation und dritte BIP-Schätzung, Donnerstag schließt die Wall Street früh um 19 Uhr, am Freitag bleibt sie zu."
+   "Krypto gibt erneut nach: Bitcoin steht bei rund 44 850 $ (−2,0 % in 24 h), Ether bei 1 459 $, Solana bei 56,8 $. Aus den Bitcoin-ETFs flossen am Montag nach vorläufigen Daten rund 115 Mio. $ ab, der Angst-und-Gier-Index fiel auf 12 (extreme Angst).",
+   "Ondo verliert weitere rund 20 % auf 0,149 $. Anders als gestern hier geschrieben gibt es einen Anlass: Ein Gericht in Delaware hat die Mutter des verstorbenen Gründers als rechtmäßig ernannte Chefin anerkannt. Der bisherige Chef führt vorerst weiter, Ende Januar folgt ein Prozess.",
+   "Der S&P 500 stieg am Montag um 0,66 % auf 7 349 Punkte, der vierte Gewinntag in Folge; Alphabet legte dank guter Stimmen zum KI-Modell Gemini Helium 2,7 % zu. Der US-Kongress hat ein Gesetz zu Chip-Exportkontrollen verabschiedet, es liegt nun bei Trump. Kurse von IonQ, Rigetti, Nike, Robinhood und Coinbase heute inklusive Nachbörse, sie können leicht vom Schlusskurs abweichen.",
+   "Heute um 16 Uhr kommt das US-Verbrauchervertrauen, morgen um 14:30 Uhr PCE-Inflation und BIP. Donnerstag schließt die Wall Street schon um 19 Uhr, Freitag bleibt sie zu."
   ],
   "analysis": [
-   "Stimmung: Aktien bleiben nach der stärksten Drei-Tage-Serie seit rund zwei Jahren im Erholungsmodus, Krypto hängt mit extremer Angst und fallendem Bitcoin weiter hinterher; Ondo zeigt mit −14 % über Nacht, wie dünn der Altcoin-Markt gerade ist.",
-   "Limits erreicht: Nike (31,75 $) liegt unter deiner Stufe 1 (33 $), die Bedingung nach den Zahlen ist erfüllt, Stufe 2 (30 $) ist 5,5 % entfernt. Alphabet (282,49 $) steht knapp unter Stufe 1 (285 $), Stufe 2 (268 $) liegt rund 5 % tiefer. Beides heute in Ruhe nach Plan prüfen, nicht aus der Morgenstimmung heraus.",
-   "Im Blick: Nvidia (141,22 $) ist 6,5 % über Stufe 1 (132 $), das 10-Q bleibt Bedingung; IonQ und Rigetti stehen weit über 27 $ bzw. 9,5 $, Robinhood rund 15 % über 62 $; der S&P 500 liegt 4,3 % über deiner Nachkaufmarke 7 000. Wegen der erwarteten Fed-Zinserhöhung ist das PCE am Mittwoch der wichtigste Termin der Woche.",
-   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 20 %, bis zur nicht aufgeladenen Stufe 31 000 $ etwa 32 %; kein Nachladen bei Bitvavo nötig, Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht."
+   "Stimmung: Aktien erholen sich weiter, Krypto nicht; bei Ondo kommt ein ungeklärter Führungsstreit hinzu, der bis mindestens Ende Januar für starke Ausschläge sorgen kann.",
+   "Limits: Nike (32,30 $) liegt weiter unter Stufe 1 (33 $), Stufe 2 (30 $) ist rund 7 % entfernt; Williams Trading hat die Aktie auf Verkaufen mit Ziel 21 $ gesenkt, Jefferies bleibt bei Kaufen mit Ziel 60 $. Alphabet (290,16 $) ist wieder über Stufe 1 (285 $) gestiegen, es fehlen knapp 2 %.",
+   "Im Blick: Nvidia (141,44 $) steht 6,7 % über Stufe 1 (132 $). Das 10-Q liegt seit dem 9.12. ohne Korrektur der Zahlen vor, aber mit wesentlichen Kontrollschwächen und laufenden Ermittlungen; „sauber“ im Sinne deiner Bedingung ist das eher nicht. IonQ, Rigetti und Robinhood sind 18 bis 26 % von ihrer Stufe 1 entfernt, die S&P-Nachkaufmarke 7 000 knapp 5 %.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 19 %, bis zur nicht aufgeladenen Stufe 31 000 $ rund 31 %; kein Nachladen bei Bitvavo nötig. Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht."
   ]
  },
  "history": {
@@ -327,6 +328,24 @@
      "NKE": 31.75,
      "HOOD": 73.14,
      "COIN": 93.67
+    }
+   },
+   {
+    "d": "2026-12-22",
+    "p": {
+     "BTC": 44851,
+     "ETH": 1458.79,
+     "SOL": 56.84,
+     "LINK": 7.53,
+     "ONDO": 0.149,
+     "SPX": 7349.16,
+     "NVDA": 141.44,
+     "GOOGL": 290.16,
+     "IONQ": 35.94,
+     "RGTI": 12.82,
+     "NKE": 32.3,
+     "HOOD": 75.51,
+     "COIN": 97.19
     }
    }
   ]
