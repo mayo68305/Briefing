@@ -1,60 +1,60 @@
 {
  "briefing": {
-  "asof": "2026-12-22T07:47:58+01:00",
+  "asof": "2026-12-23T07:49:00+01:00",
   "note": "Automatisch aktualisiert von Claude.",
-  "fx": 1.0689,
+  "fx": 1.068,
   "prices": {
    "BTC": {
-    "p": 44851,
-    "c": -2.0
+    "p": 47076,
+    "c": 3.2
    },
    "ETH": {
-    "p": 1458.79,
-    "c": -3.3
+    "p": 1518.58,
+    "c": 2.0
    },
    "SOL": {
-    "p": 56.84,
-    "c": -4.2
+    "p": 58.43,
+    "c": 0.9
    },
    "LINK": {
-    "p": 7.53,
-    "c": -3.6
+    "p": 7.66,
+    "c": 0.2
    },
    "ONDO": {
-    "p": 0.149,
-    "c": -20.5
+    "p": 0.1541,
+    "c": 0.4
    },
    "SPX": {
-    "p": 7349.16,
-    "c": 0.66
+    "p": 7318.07,
+    "c": -0.42
    },
    "NVDA": {
-    "p": 141.44,
-    "c": 0.16
-   },
-   "GOOGL": {
-    "p": 290.16,
-    "c": 2.72
+    "p": 134.93,
+    "c": -4.6
    },
    "IONQ": {
-    "p": 35.94,
-    "c": -2.12
+    "p": 32.84,
+    "c": -9.36
+   },
+   "GOOGL": {
+    "p": 290.25,
+    "c": 0.03
    },
    "RGTI": {
-    "p": 12.82,
-    "c": -2.95
+    "p": 11.39,
+    "c": -10.99
    },
    "NKE": {
-    "p": 32.3,
-    "c": 1.73
+    "p": 32.62,
+    "c": 0.69
    },
    "HOOD": {
-    "p": 75.51,
-    "c": 3.24
+    "p": 75.31,
+    "c": 0.35
    },
    "COIN": {
-    "p": 97.19,
-    "c": 3.76
+    "p": 97.08,
+    "c": 0.26
    }
   },
   "ranges": {
@@ -88,16 +88,16 @@
    }
   },
   "news": [
-   "Krypto gibt erneut nach: Bitcoin steht bei rund 44 850 $ (−2,0 % in 24 h), Ether bei 1 459 $, Solana bei 56,8 $. Aus den Bitcoin-ETFs flossen am Montag nach vorläufigen Daten rund 115 Mio. $ ab, der Angst-und-Gier-Index fiel auf 12 (extreme Angst).",
-   "Ondo verliert weitere rund 20 % auf 0,149 $. Anders als gestern hier geschrieben gibt es einen Anlass: Ein Gericht in Delaware hat die Mutter des verstorbenen Gründers als rechtmäßig ernannte Chefin anerkannt. Der bisherige Chef führt vorerst weiter, Ende Januar folgt ein Prozess.",
-   "Der S&P 500 stieg am Montag um 0,66 % auf 7 349 Punkte, der vierte Gewinntag in Folge; Alphabet legte dank guter Stimmen zum KI-Modell Gemini Helium 2,7 % zu. Der US-Kongress hat ein Gesetz zu Chip-Exportkontrollen verabschiedet, es liegt nun bei Trump. Kurse von IonQ, Rigetti, Nike, Robinhood und Coinbase heute inklusive Nachbörse, sie können leicht vom Schlusskurs abweichen.",
-   "Heute um 16 Uhr kommt das US-Verbrauchervertrauen, morgen um 14:30 Uhr PCE-Inflation und BIP. Donnerstag schließt die Wall Street schon um 19 Uhr, Freitag bleibt sie zu."
+   "Nvidia fiel am Dienstag um 4,6 % auf 134,93 $: S&P Global hat die Kreditnote wegen Mängeln bei Unternehmensführung und internen Kontrollen von AA auf AA- gesenkt, Ausblick negativ. Dazu belastet das Gesetz zu Chip-Exportkontrollen; ob Trump unterschreibt, ist offen. Laut einem Medienbericht könnte er heute um 22 Uhr entscheiden.",
+   "Bitcoin sprang über Nacht zeitweise über 49 000 $ und steht nun bei rund 47 080 $ (+3,2 % in 24 h). Medien nennen als Auslöser Forschungsnotizen zu quantensicheren Bitcoin-Signaturen von Anthropic (dem Entwickler von Claude, der dieses Briefing schreibt) und aufgelöste Short-Wetten. Aus den Bitcoin-ETFs flossen am Dienstag dennoch 77 Mio. $ ab, am Montag waren es endgültig 217 Mio. $ statt der gestern gemeldeten 115 Mio. $.",
+   "Quantenaktien brachen ein: IonQ −9,4 % auf 32,84 $, nachdem 3,45 Mio. Aktien eines Altaktionärs zum Weiterverkauf registriert wurden, Rigetti −11 % auf 11,39 $. Der S&P 500 gab nur 0,42 % auf 7 318 Punkte nach, obwohl das US-Verbrauchervertrauen mit 92,2 klar unter der Erwartung von 103,7 lag.",
+   "Heute um 14:30 Uhr kommen PCE-Inflation (Kernrate erwartet: 3,4 %) und US-BIP. Morgen schließt die Wall Street schon um 19 Uhr, Freitag bleibt sie zu; am Freitag laufen zudem Bitcoin-Optionen über rund 9,5 Mrd. $ aus."
   ],
   "analysis": [
-   "Stimmung: Aktien erholen sich weiter, Krypto nicht; bei Ondo kommt ein ungeklärter Führungsstreit hinzu, der bis mindestens Ende Januar für starke Ausschläge sorgen kann.",
-   "Limits: Nike (32,30 $) liegt weiter unter Stufe 1 (33 $), Stufe 2 (30 $) ist rund 7 % entfernt; Williams Trading hat die Aktie auf Verkaufen mit Ziel 21 $ gesenkt, Jefferies bleibt bei Kaufen mit Ziel 60 $. Alphabet (290,16 $) ist wieder über Stufe 1 (285 $) gestiegen, es fehlen knapp 2 %.",
-   "Im Blick: Nvidia (141,44 $) steht 6,7 % über Stufe 1 (132 $). Das 10-Q liegt seit dem 9.12. ohne Korrektur der Zahlen vor, aber mit wesentlichen Kontrollschwächen und laufenden Ermittlungen; „sauber“ im Sinne deiner Bedingung ist das eher nicht. IonQ, Rigetti und Robinhood sind 18 bis 26 % von ihrer Stufe 1 entfernt, die S&P-Nachkaufmarke 7 000 knapp 5 %.",
-   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 19 %, bis zur nicht aufgeladenen Stufe 31 000 $ rund 31 %; kein Nachladen bei Bitvavo nötig. Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht."
+   "Stimmung: Chip- und Quantenaktien unter Druck, der breite Markt hält sich. Der Bitcoin-Sprung ist nachrichtengetrieben und teils schon wieder abgegeben, der Angst-und-Gier-Index lag zuletzt bei 10 (extreme Angst).",
+   "Limits: Achtung, Nvidia (134,93 $) steht nur noch gut 2 % über Stufe 1 (132 $). Deine Bedingung, ein sauberes 10-Q, sehe ich aber weiter nicht erfüllt: Der Bericht enthält wesentliche Kontrollschwächen, Ermittlungen laufen, und die Herabstufung zielt genau darauf. Nach deinem Plan löst das Erreichen der 132 $ allein also keinen Kauf aus.",
+   "Im Blick: Nike (32,62 $) liegt weiter unter Stufe 1 (33 $), die Zahlen vom 17.12. sind da, bis Stufe 2 (30 $) sind es 8 %. Alphabet (290,25 $) fehlen knapp 2 % bis 285 $. IonQ, Rigetti und Robinhood sind jetzt 17 bis 18 % von ihrer Stufe 1 entfernt, die S&P-Nachkaufmarke 7 000 gut 4 %.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen gut 22 %, bis zur nicht aufgeladenen Stufe 31 000 $ rund 34 %; kein Nachladen bei Bitvavo nötig. Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht. Dem Sprung hinterherzukaufen, passt nicht zu deinem Grundsatz, nichts zu überstürzen."
   ]
  },
  "history": {
@@ -346,6 +346,24 @@
      "NKE": 32.3,
      "HOOD": 75.51,
      "COIN": 97.19
+    }
+   },
+   {
+    "d": "2026-12-23",
+    "p": {
+     "BTC": 47076,
+     "COIN": 97.08,
+     "ETH": 1518.58,
+     "GOOGL": 290.25,
+     "HOOD": 75.31,
+     "IONQ": 32.84,
+     "LINK": 7.66,
+     "NKE": 32.62,
+     "NVDA": 134.93,
+     "ONDO": 0.1541,
+     "RGTI": 11.39,
+     "SOL": 58.43,
+     "SPX": 7318.07
     }
    }
   ]
