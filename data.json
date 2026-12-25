@@ -1,68 +1,60 @@
 {
  "briefing": {
-  "analysis": [
-   "Stimmung: Aktien freundlich, aber hohe Inflation und steigende Zinsen bleiben Gegenwind, besonders für noch unprofitable Werte wie IonQ und Rigetti. Bei Krypto herrscht weiter extreme Angst (Index 13 nach 10).",
-   "Limits: Nike schloss bei 33,01 $, also praktisch genau auf deiner Stufe 1 (33 $). Die Zahlen vom 17.12. sind da, deine Bedingung ist damit erfüllt, sie fielen aber schwach aus: Umsatz −11 %. Bis Stufe 2 (30 $) sind es gut 9 %. Nvidia ist wieder gut 6 % von 132 $ entfernt, und die Bedingung eines sauberen 10-Q sehe ich weiter nicht erfüllt.",
-   "Im Blick: Alphabet (289,42 $) fehlen nur noch 1,5 % bis 285 $, das ist das nächste offene Limit. Rigetti ist noch 11 % von 9,50 $ entfernt, IonQ gut 13 % von 27 $, die S&P-Nachkaufmarke 7 000 gut 5 %. Für Robinhood fand ich keinen gesicherten Schlusskurs, nur ein Plus von knapp 0,6 %.",
-   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen gut 23 %, bis zur nicht aufgeladenen Stufe 31 000 $ rund 35 %; kein Nachladen bei Bitvavo nötig. Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht. Über die Feiertage gilt dein Grundsatz: nichts überstürzen."
-  ],
-  "asof": "2026-12-24T07:48:00+01:00",
-  "fx": 1.0687,
-  "news": [
-   "Nvidia machte den Rückschlag vom Dienstag fast wett: +4,4 % auf 140,81 $. Auslöser waren Berichte über einen Chip-Auftrag von SpaceX über 250 Mrd. $ und Trumps Zweifel am Exportgesetz. Eine Entscheidung habe ich nicht gefunden; er hat bis Anfang Januar Zeit, ohne sein Zutun wird das Gesetz voraussichtlich trotzdem gültig.",
-   "Die US-Kerninflation (PCE) stieg im November auf 3,4 %, den höchsten Stand seit drei Jahren, das BIP wuchs im dritten Quartal um 4,3 %. Der Markt sieht rund 85 % Wahrscheinlichkeit für eine weitere Zinserhöhung im Januar. Trotzdem gewann der S&P 500 0,8 % auf 7 378 Punkte, der Dow schloss erstmals über 50 000.",
-   "Bitcoin steht bei rund 47 500 $ (+1,1 % in 24 h). In die Bitcoin-ETFs flossen am Mittwoch 19,8 Mio. $, nach rund 294 Mio. $ Abflüssen an den zwei Tagen davor. Quantenaktien fielen den zweiten Tag: IonQ −4,6 % auf 31,21 $, Rigetti −6,4 % auf 10,66 $.",
-   "Heute schließt die Wall Street schon um 19 Uhr, morgen bleibt sie zu, weiter geht es am Montag. Morgen laufen Bitcoin-Optionen über rund 9,4 Mrd. $ aus; bei dünnem Feiertagshandel sind größere Ausschläge möglich."
-  ],
+  "asof": "2026-12-25T07:50:00+01:00",
   "note": "Automatisch aktualisiert von Claude.",
+  "fx": 1.0695,
   "prices": {
    "BTC": {
-    "c": 1.1,
-    "p": 47511
-   },
-   "COIN": {
-    "c": 1.18,
-    "p": 98.23
+    "p": 49652,
+    "c": 4.0
    },
    "ETH": {
-    "c": 1.49,
-    "p": 1542.86
-   },
-   "GOOGL": {
-    "c": -0.17,
-    "p": 289.42
-   },
-   "IONQ": {
-    "c": -4.56,
-    "p": 31.21
-   },
-   "LINK": {
-    "c": 1,
-    "p": 7.75
-   },
-   "NKE": {
-    "c": 1.2,
-    "p": 33.01
-   },
-   "NVDA": {
-    "c": 4.36,
-    "p": 140.81
-   },
-   "ONDO": {
-    "c": 8.1,
-    "p": 0.1665
-   },
-   "RGTI": {
-    "c": -6.41,
-    "p": 10.66
+    "p": 1572.13,
+    "c": 1.87
    },
    "SOL": {
-    "c": 1.04,
-    "p": 59.1
+    "p": 61.64,
+    "c": 3.86
+   },
+   "LINK": {
+    "p": 7.95,
+    "c": 2.5
+   },
+   "ONDO": {
+    "p": 0.1649,
+    "c": -0.6
    },
    "SPX": {
-    "c": 0.82,
-    "p": 7378.44
+    "p": 7430.93,
+    "c": 0.71
+   },
+   "NVDA": {
+    "p": 141.83,
+    "c": 0.72
+   },
+   "IONQ": {
+    "p": 31.02,
+    "c": -0.61
+   },
+   "GOOGL": {
+    "p": 292.91,
+    "c": 1.21
+   },
+   "RGTI": {
+    "p": 10.78,
+    "c": 1.13
+   },
+   "NKE": {
+    "p": 33.28,
+    "c": 0.82
+   },
+   "HOOD": {
+    "p": 76.64,
+    "c": 1.16
+   },
+   "COIN": {
+    "p": 101.72,
+    "c": 3.55
    }
   },
   "ranges": {
@@ -94,7 +86,19 @@
     "hi": 28.06,
     "lo": 6.87
    }
-  }
+  },
+  "news": [
+   "Bitcoin steht bei rund 49 650 $ (+4 % in 24 h) und kam an Heiligabend mit 49 964 $ bis auf 36 $ an die 50 000 heran. Heute um 9 Uhr laufen Optionen über rund 9,6 Mrd. $ aus; bei dünnem Feiertagshandel sind Ausschläge in beide Richtungen möglich.",
+   "Die USA und China haben ihre Handelspause um sechs Monate bis 10. Juli 2027 verlängert. Der S&P 500 stieg am verkürzten Handelstag um 0,7 % auf 7 431 Punkte, den höchsten Schluss seit dem 13. November, der Dow um 0,9 % auf 50 539.",
+   "Trump will das Chip-Exportgesetz nun doch unterschreiben, einen Termin gibt es noch nicht. Es soll China von den modernsten KI-Chips abschneiden. Nvidia schloss trotzdem 0,7 % höher bei 141,83 $.",
+   "Heute bleibt die Wall Street zu, weiter geht es am Montag. Am Mittwoch folgt das Fed-Protokoll, am Donnerstag kommen die US-Arbeitsmarktdaten (Erstanträge). Der nächste Zinsentscheid ist am 27. Januar, der Markt sieht rund 85 % Wahrscheinlichkeit für eine Erhöhung."
+  ],
+  "analysis": [
+   "Stimmung: Aktien und Krypto gehen freundlich in die Feiertage, getragen von der Entspannung zwischen den USA und China. Bei Krypto herrscht trotz des Anstiegs weiter extreme Angst (Index 15 nach 13), und zehnjährige US-Zinsen um 5 % bleiben Gegenwind für IonQ und Rigetti.",
+   "Limits: Nike lag kurz vor Handelsschluss bei 33,28 $, also nur 0,8 % über deiner Stufe 1 (33 $); einen offiziellen Schlusskurs fand ich nicht. Die Bedingung (Zahlen vom 17.12.) ist erfüllt, das Quartal war mit 11 % weniger Umsatz aber schwach. Bis Stufe 2 (30 $) sind es knapp 10 %.",
+   "Im Blick: Alphabet (292,91 $) ist noch 2,7 % von 285 $ entfernt, Nvidia knapp 7 % von 132 $. Der Nvidia-10-Q ist seit 9.12. eingereicht, ohne Korrektur alter Zahlen, aber mit wesentlichen Kontrollschwächen und laufenden Ermittlungen; als „sauber“ werte ich ihn deshalb nicht. Rigetti fehlen 12 % bis 9,50 $, IonQ 13 % bis 27 $, Robinhood 19 % bis 62 $ und dem S&P knapp 6 % bis 7 000.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen gut 26 %, bis zur nicht aufgeladenen Stufe 31 000 $ knapp 38 %; kein Nachladen bei Bitvavo nötig. Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht. Dem Anstieg hinterherzulaufen passt nicht zu deinem Plan, bis Montag gibt es bei Aktien nichts zu tun."
+  ]
  },
  "history": {
   "days": [
@@ -377,6 +381,24 @@
      "RGTI": 10.66,
      "SOL": 59.1,
      "SPX": 7378.44
+    }
+   },
+   {
+    "d": "2026-12-25",
+    "p": {
+     "BTC": 49652,
+     "ETH": 1572.13,
+     "SOL": 61.64,
+     "LINK": 7.95,
+     "ONDO": 0.1649,
+     "SPX": 7430.93,
+     "NVDA": 141.83,
+     "IONQ": 31.02,
+     "GOOGL": 292.91,
+     "RGTI": 10.78,
+     "NKE": 33.28,
+     "HOOD": 76.64,
+     "COIN": 101.72
     }
    }
   ]
