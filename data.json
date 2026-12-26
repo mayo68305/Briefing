@@ -1,60 +1,72 @@
 {
  "briefing": {
-  "asof": "2026-12-25T07:50:00+01:00",
+  "analysis": [
+   "Stimmung: Der Weihnachtsanstieg bei Krypto verliert an Kraft, der Angst-Index steht mit 15 weiter bei extremer Angst. ONDO ist mit −30 % in sieben Tagen der schwächste Wert: Ein Gericht hat im Streit um die Firmenführung gegen den amtierenden Chef entschieden, Ende Januar folgt der nächste Prozess. Das spricht im Altcoin-Topf für Geduld bei ONDO.",
+   "Limits: Nike schloss am 24.12. bei 33,29 $ und liegt damit nur 0,9 % über deiner Stufe 1 (33 $), nachbörslich waren es 33,15 $. Das Limit kann am Montag also erreicht werden. Die Bedingung (Zahlen vom 17.12.) ist erfüllt, das Quartal war aber schwach; bis Stufe 2 (30 $) sind es knapp 10 %.",
+   "Im Blick: Alphabet fehlen 2,7 % bis 285 $, Nvidia 7 % bis 132 $. Bei Nvidia werte ich den 10-Q wegen der gemeldeten Kontrollschwächen weiter nicht als „sauber“, dazu kommt das Risiko durch das Chipgesetz. Rigetti fehlen 12 % bis 9,50 $, IonQ 13 % bis 27 $, Robinhood 19 % bis 62 $ und dem S&P knapp 6 % bis 7 000.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 26 %, bis zur nicht aufgeladenen Stufe 31 000 $ rund 37 %; kein Nachladen bei Bitvavo nötig. Coinbase (Aktie) bleibt laut Plan gesperrt, solange BTC über 35 000 $ steht, der Angriff ändert daran nichts. Am Wochenende gibt es nichts zu tun."
+  ],
+  "asof": "2026-12-26T08:55:00+01:00",
+  "fx": 1.07,
+  "news": [
+   "Bitcoin sprang am ersten Weihnachtstag kurz über 50 000 $ (Hoch rund 50 680 $), konnte das nach dem Verfall der Optionen aber nicht halten und steht bei rund 49 000 $ (−1,5 % in 24 h).",
+   "Coinbase bestätigt einen Angriff an Weihnachten: Über einen Fehler bei der Einzahlung wurde Firmengeld gestohlen, Beobachter schätzen 80 bis 86 Mio. $. Laut Coinbase sind keine Kundengelder betroffen und die Lücke ist geschlossen. Die Aktie kann darauf erst am Montag reagieren.",
+   "Trump hat bis 1. Januar Zeit, das Chip-Exportgesetz zu unterschreiben, und will das auch tun; eine Unterschrift ist noch nicht verlässlich bestätigt. China droht mit „entschlossenen Gegenmaßnahmen“.",
+   "Die US-Börsen öffnen wieder am Montag. Am Mittwoch um 20 Uhr folgt das Fed-Protokoll, am Donnerstag kommen die Erstanträge auf Arbeitslosenhilfe, am 1. Januar ist geschlossen."
+  ],
   "note": "Automatisch aktualisiert von Claude.",
-  "fx": 1.0695,
   "prices": {
    "BTC": {
-    "p": 49652,
-    "c": 4.0
-   },
-   "ETH": {
-    "p": 1572.13,
-    "c": 1.87
-   },
-   "SOL": {
-    "p": 61.64,
-    "c": 3.86
-   },
-   "LINK": {
-    "p": 7.95,
-    "c": 2.5
-   },
-   "ONDO": {
-    "p": 0.1649,
-    "c": -0.6
-   },
-   "SPX": {
-    "p": 7430.93,
-    "c": 0.71
-   },
-   "NVDA": {
-    "p": 141.83,
-    "c": 0.72
-   },
-   "IONQ": {
-    "p": 31.02,
-    "c": -0.61
-   },
-   "GOOGL": {
-    "p": 292.91,
-    "c": 1.21
-   },
-   "RGTI": {
-    "p": 10.78,
-    "c": 1.13
-   },
-   "NKE": {
-    "p": 33.28,
-    "c": 0.82
-   },
-   "HOOD": {
-    "p": 76.64,
-    "c": 1.16
+    "c": -1.5,
+    "p": 49005
    },
    "COIN": {
-    "p": 101.72,
-    "c": 3.55
+    "c": 3.55,
+    "p": 101.72
+   },
+   "ETH": {
+    "c": -1,
+    "p": 1559.05
+   },
+   "GOOGL": {
+    "c": 1.21,
+    "p": 292.91
+   },
+   "HOOD": {
+    "c": 1.16,
+    "p": 76.64
+   },
+   "IONQ": {
+    "c": -0.61,
+    "p": 31.02
+   },
+   "LINK": {
+    "c": -1.7,
+    "p": 7.8
+   },
+   "NKE": {
+    "c": 0.85,
+    "p": 33.29
+   },
+   "NVDA": {
+    "c": 0.72,
+    "p": 141.83
+   },
+   "ONDO": {
+    "c": -5.5,
+    "p": 0.1549
+   },
+   "RGTI": {
+    "c": 1.13,
+    "p": 10.78
+   },
+   "SOL": {
+    "c": -3.1,
+    "p": 59.75
+   },
+   "SPX": {
+    "c": 0.71,
+    "p": 7430.93
    }
   },
   "ranges": {
@@ -86,19 +98,7 @@
     "hi": 28.06,
     "lo": 6.87
    }
-  },
-  "news": [
-   "Bitcoin steht bei rund 49 650 $ (+4 % in 24 h) und kam an Heiligabend mit 49 964 $ bis auf 36 $ an die 50 000 heran. Heute um 9 Uhr laufen Optionen über rund 9,6 Mrd. $ aus; bei dünnem Feiertagshandel sind Ausschläge in beide Richtungen möglich.",
-   "Die USA und China haben ihre Handelspause um sechs Monate bis 10. Juli 2027 verlängert. Der S&P 500 stieg am verkürzten Handelstag um 0,7 % auf 7 431 Punkte, den höchsten Schluss seit dem 13. November, der Dow um 0,9 % auf 50 539.",
-   "Trump will das Chip-Exportgesetz nun doch unterschreiben, einen Termin gibt es noch nicht. Es soll China von den modernsten KI-Chips abschneiden. Nvidia schloss trotzdem 0,7 % höher bei 141,83 $.",
-   "Heute bleibt die Wall Street zu, weiter geht es am Montag. Am Mittwoch folgt das Fed-Protokoll, am Donnerstag kommen die US-Arbeitsmarktdaten (Erstanträge). Der nächste Zinsentscheid ist am 27. Januar, der Markt sieht rund 85 % Wahrscheinlichkeit für eine Erhöhung."
-  ],
-  "analysis": [
-   "Stimmung: Aktien und Krypto gehen freundlich in die Feiertage, getragen von der Entspannung zwischen den USA und China. Bei Krypto herrscht trotz des Anstiegs weiter extreme Angst (Index 15 nach 13), und zehnjährige US-Zinsen um 5 % bleiben Gegenwind für IonQ und Rigetti.",
-   "Limits: Nike lag kurz vor Handelsschluss bei 33,28 $, also nur 0,8 % über deiner Stufe 1 (33 $); einen offiziellen Schlusskurs fand ich nicht. Die Bedingung (Zahlen vom 17.12.) ist erfüllt, das Quartal war mit 11 % weniger Umsatz aber schwach. Bis Stufe 2 (30 $) sind es knapp 10 %.",
-   "Im Blick: Alphabet (292,91 $) ist noch 2,7 % von 285 $ entfernt, Nvidia knapp 7 % von 132 $. Der Nvidia-10-Q ist seit 9.12. eingereicht, ohne Korrektur alter Zahlen, aber mit wesentlichen Kontrollschwächen und laufenden Ermittlungen; als „sauber“ werte ich ihn deshalb nicht. Rigetti fehlen 12 % bis 9,50 $, IonQ 13 % bis 27 $, Robinhood 19 % bis 62 $ und dem S&P knapp 6 % bis 7 000.",
-   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen gut 26 %, bis zur nicht aufgeladenen Stufe 31 000 $ knapp 38 %; kein Nachladen bei Bitvavo nötig. Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht. Dem Anstieg hinterherzulaufen passt nicht zu deinem Plan, bis Montag gibt es bei Aktien nichts zu tun."
-  ]
+  }
  },
  "history": {
   "days": [
@@ -387,18 +387,36 @@
     "d": "2026-12-25",
     "p": {
      "BTC": 49652,
+     "COIN": 101.72,
      "ETH": 1572.13,
-     "SOL": 61.64,
-     "LINK": 7.95,
-     "ONDO": 0.1649,
-     "SPX": 7430.93,
-     "NVDA": 141.83,
-     "IONQ": 31.02,
      "GOOGL": 292.91,
-     "RGTI": 10.78,
-     "NKE": 33.28,
      "HOOD": 76.64,
-     "COIN": 101.72
+     "IONQ": 31.02,
+     "LINK": 7.95,
+     "NKE": 33.28,
+     "NVDA": 141.83,
+     "ONDO": 0.1649,
+     "RGTI": 10.78,
+     "SOL": 61.64,
+     "SPX": 7430.93
+    }
+   },
+   {
+    "d": "2026-12-26",
+    "p": {
+     "BTC": 49005,
+     "COIN": 101.72,
+     "ETH": 1559.05,
+     "GOOGL": 292.91,
+     "HOOD": 76.64,
+     "IONQ": 31.02,
+     "LINK": 7.8,
+     "NKE": 33.29,
+     "NVDA": 141.83,
+     "ONDO": 0.1549,
+     "RGTI": 10.78,
+     "SOL": 59.75,
+     "SPX": 7430.93
     }
    }
   ]
