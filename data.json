@@ -1,32 +1,32 @@
 {
  "briefing": {
   "analysis": [
-   "Stimmung: Der Weihnachtsanstieg bei Krypto verliert an Kraft, der Angst-Index steht mit 15 weiter bei extremer Angst. ONDO ist mit −30 % in sieben Tagen der schwächste Wert: Ein Gericht hat im Streit um die Firmenführung gegen den amtierenden Chef entschieden, Ende Januar folgt der nächste Prozess. Das spricht im Altcoin-Topf für Geduld bei ONDO.",
-   "Limits: Nike schloss am 24.12. bei 33,29 $ und liegt damit nur 0,9 % über deiner Stufe 1 (33 $), nachbörslich waren es 33,15 $. Das Limit kann am Montag also erreicht werden. Die Bedingung (Zahlen vom 17.12.) ist erfüllt, das Quartal war aber schwach; bis Stufe 2 (30 $) sind es knapp 10 %.",
-   "Im Blick: Alphabet fehlen 2,7 % bis 285 $, Nvidia 7 % bis 132 $. Bei Nvidia werte ich den 10-Q wegen der gemeldeten Kontrollschwächen weiter nicht als „sauber“, dazu kommt das Risiko durch das Chipgesetz. Rigetti fehlen 12 % bis 9,50 $, IonQ 13 % bis 27 $, Robinhood 19 % bis 62 $ und dem S&P knapp 6 % bis 7 000.",
-   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 26 %, bis zur nicht aufgeladenen Stufe 31 000 $ rund 37 %; kein Nachladen bei Bitvavo nötig. Coinbase (Aktie) bleibt laut Plan gesperrt, solange BTC über 35 000 $ steht, der Angriff ändert daran nichts. Am Wochenende gibt es nichts zu tun."
+   "Stimmung: Der Angst-Index steht bei 13 und damit weiter auf extremer Angst, obwohl Bitcoin in sieben Tagen rund 6 % gewonnen hat. ONDO bleibt mit rund −30 % in sieben Tagen der schwächste Wert, der Streit um die Firmenführung ist nicht gelöst.",
+   "Limits: Nike ist mit 33,29 $ nur 0,9 % von deiner Stufe 1 (33 $) entfernt und kann sie am Montag erreichen. Die Bedingung (Zahlen vom 17.12.) ist erfüllt, das Quartal war aber schwach; bis Stufe 2 (30 $) sind es knapp 10 %.",
+   "Im Blick: Alphabet fehlen 2,7 % bis 285 $, Nvidia 7 % bis 132 $. Der verspätete 10-Q von Nvidia ist zwar eingereicht, nennt aber Kontrollschwächen und laufende Untersuchungen; als „sauber“ werte ich ihn deshalb nicht.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 26 %, bis zur nicht aufgeladenen Stufe 31 000 $ rund 37 %. Bei Bitvavo ist kein Nachladen nötig, und die Coinbase-Aktie bleibt laut Plan gesperrt, solange BTC über 35 000 $ steht."
   ],
-  "asof": "2026-12-26T08:55:00+01:00",
+  "asof": "2026-12-27T08:45:48+01:00",
   "fx": 1.07,
   "news": [
-   "Bitcoin sprang am ersten Weihnachtstag kurz über 50 000 $ (Hoch rund 50 680 $), konnte das nach dem Verfall der Optionen aber nicht halten und steht bei rund 49 000 $ (−1,5 % in 24 h).",
-   "Coinbase bestätigt einen Angriff an Weihnachten: Über einen Fehler bei der Einzahlung wurde Firmengeld gestohlen, Beobachter schätzen 80 bis 86 Mio. $. Laut Coinbase sind keine Kundengelder betroffen und die Lücke ist geschlossen. Die Aktie kann darauf erst am Montag reagieren.",
-   "Trump hat bis 1. Januar Zeit, das Chip-Exportgesetz zu unterschreiben, und will das auch tun; eine Unterschrift ist noch nicht verlässlich bestätigt. China droht mit „entschlossenen Gegenmaßnahmen“.",
-   "Die US-Börsen öffnen wieder am Montag. Am Mittwoch um 20 Uhr folgt das Fed-Protokoll, am Donnerstag kommen die Erstanträge auf Arbeitslosenhilfe, am 1. Januar ist geschlossen."
+   "Bitcoin hält sich im dünnen Feiertagshandel bei rund 49 200 $ (+0,5 % in 24 h). Die 50 000 $ konnte der Kurs nicht halten, am Samstag ging es zwischenzeitlich bis etwa 48 600 $ zurück.",
+   "Coinbase: Datenanalysten schätzen den Schaden des Angriffs auf rund 86 Mio. $, mehr als der operative Gewinn des letzten Quartals (61,7 Mio. $). Coinbase spricht von einem „kleinen Betrag“ und nennt keine Summe, Kundengelder seien nicht betroffen. Ein Terminkontrakt auf die Aktie fiel nach der Meldung um rund 5 %; die Börse reagiert erst am Montag.",
+   "Eine Unterschrift von Trump unter das Chip-Exportgesetz ist weiterhin nicht bestätigt. China droht für diesen Fall mit Gegenmaßnahmen.",
+   "Morgen öffnen die US-Börsen wieder. Mittwoch um 20 Uhr folgt das Fed-Protokoll, am Freitag (1. Januar) ist geschlossen."
   ],
   "note": "Automatisch aktualisiert von Claude.",
   "prices": {
    "BTC": {
-    "c": -1.5,
-    "p": 49005
+    "c": 0.5,
+    "p": 49205
    },
    "COIN": {
     "c": 3.55,
     "p": 101.72
    },
    "ETH": {
-    "c": -1,
-    "p": 1559.05
+    "c": 1.2,
+    "p": 1577.94
    },
    "GOOGL": {
     "c": 1.21,
@@ -41,8 +41,8 @@
     "p": 31.02
    },
    "LINK": {
-    "c": -1.7,
-    "p": 7.8
+    "c": -0.2,
+    "p": 7.78
    },
    "NKE": {
     "c": 0.85,
@@ -53,16 +53,16 @@
     "p": 141.83
    },
    "ONDO": {
-    "c": -5.5,
-    "p": 0.1549
+    "c": -1.5,
+    "p": 0.1531
    },
    "RGTI": {
     "c": 1.13,
     "p": 10.78
    },
    "SOL": {
-    "c": -3.1,
-    "p": 59.75
+    "c": 0.2,
+    "p": 59.93
    },
    "SPX": {
     "c": 0.71,
@@ -98,6 +98,33 @@
     "hi": 28.06,
     "lo": 6.87
    }
+  },
+  "review": {
+   "kicker": "KW 52 · Rückblick und Ausblick",
+   "perf": {
+    "BTC": 6.1,
+    "COIN": 8.59,
+    "ETH": 2.2,
+    "GOOGL": 3.69,
+    "HOOD": 4.79,
+    "IONQ": -15.52,
+    "LINK": 0.9,
+    "NKE": 4.85,
+    "NVDA": 0.43,
+    "ONDO": -29.9,
+    "RGTI": -18.4,
+    "SOL": 1.1,
+    "SPX": 1.78
+   },
+   "points": [
+    "Aktien: Der S&P 500 stieg in der kurzen Weihnachtswoche um 1,8 % auf 7 431 Punkte, die zweite Gewinnwoche in Folge. Gegenwind bleibt: Die Kerninflation (PCE) liegt bei 3,4 %, die Rendite zehnjähriger US-Anleihen bei rund 5 %, und der Markt rechnet mit weiteren Zinserhöhungen 2027.",
+    "Quanten: IonQ (−15,5 %) und Rigetti (−18,4 %) gaben die Rally der Vorwoche wieder ab. Sie sind deinen ersten Stufen damit deutlich näher gekommen, es fehlen aber noch 13 % bis 27 $ und 12 % bis 9,50 $.",
+    "Krypto: Bitcoin drehte von rund 45 000 $ am Dienstag bis kurz über 50 000 $ an Weihnachten und liegt auf Wochensicht rund 6 % im Plus. In die US-Bitcoin-ETFs flossen in der Woche aber netto nur 7,6 Mio. $, der Anstieg steht also auf dünnem Fundament.",
+    "Deine Limits: Am nächsten liegen Nike (0,9 % bis 33 $) und Alphabet (2,7 % bis 285 $), danach der S&P 500 (knapp 6 % bis 7 000) und Nvidia (7 % bis 132 $). In der App sind noch keine Käufe eingetragen; laut Plan waren 4k im MSCI World ETF sofort vorgesehen. Falls das schon erledigt ist, trag es bitte nach.",
+    "Termine: Montag reagiert die Coinbase-Aktie auf den Angriff. Mittwoch kommen um 15:45 Uhr der Chicago-Einkaufsmanagerindex und um 20 Uhr das Fed-Protokoll, Donnerstag um 14:30 Uhr die Erstanträge auf Arbeitslosenhilfe. Freitag ist die US-Börse zu, um 9 Uhr verfallen Bitcoin-Optionen über rund 860 Mio. $.",
+    "Plan: Limits unverändert lassen und zwischen den Jahren keinen Kursen hinterherlaufen, weil dünner Handel Ausschläge verstärkt. Wird Nike bei 33 $ erreicht, gilt nur Stufe 1; bei Nvidia und ONDO spricht die offene Nachrichtenlage weiter für Geduld."
+   ],
+   "title": "Wochenanalyse"
   }
  },
  "history": {
@@ -416,6 +443,24 @@
      "ONDO": 0.1549,
      "RGTI": 10.78,
      "SOL": 59.75,
+     "SPX": 7430.93
+    }
+   },
+   {
+    "d": "2026-12-27",
+    "p": {
+     "BTC": 49205,
+     "COIN": 101.72,
+     "ETH": 1577.94,
+     "GOOGL": 292.91,
+     "HOOD": 76.64,
+     "IONQ": 31.02,
+     "LINK": 7.78,
+     "NKE": 33.29,
+     "NVDA": 141.83,
+     "ONDO": 0.1531,
+     "RGTI": 10.78,
+     "SOL": 59.93,
      "SPX": 7430.93
     }
    }
