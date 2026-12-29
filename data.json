@@ -1,72 +1,60 @@
 {
  "briefing": {
-  "analysis": [
-   "Stimmung: Die Woche startet vorsichtig, der Angst-Index bleibt bei 13 (extreme Angst). Der Rücksetzer bei Bitcoin ist nach dem Anlauf auf 50 000 $ bisher mild, der Feiertagshandel ist aber dünn und kann Ausschläge verstärken.",
-   "Limits: Nike fehlen vom letzten Schlusskurs 33,29 $ nur 0,9 % bis zu deiner Stufe 1 (33 $), sie kann also heute erreicht werden. Alphabet fehlen 2,7 % bis 285 $, dem S&P 500 5,8 % bis 7 000 Punkte.",
-   "Im Blick: Nvidia steht 6,9 % über deiner Stufe 132 $ und könnte heute auf das Chip-Gesetz reagieren. Die Bedingung „sauberer 10-Q“ sehe ich wegen der gemeldeten Kontrollschwächen weiter nicht erfüllt, ein Kursrutsch allein wäre nach deinem Plan also kein Kaufsignal.",
-   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 24 %, bis zur nicht aufgeladenen Stufe 31 000 $ rund 36 %. Nachladen bei Bitvavo ist nicht nötig, und Coinbase bleibt laut Plan gesperrt, solange BTC über 35 000 $ steht."
-  ],
-  "asof": "2026-12-28T07:55:00+01:00",
-  "fx": 1.068,
-  "news": [
-   "Trump will das Chip-Exportgesetz gegen China nicht unterschreiben, lässt es aber ohne Unterschrift in Kraft treten, voraussichtlich um den Jahreswechsel. Nvidia rechnet in seinem Ausblick ohnehin nicht mit China-Umsätzen im Rechenzentrum; das größere Risiko wären Gegenmaßnahmen aus Peking.",
-   "Bitcoin fiel daraufhin in der Nacht um rund 2 % auf etwa 48 200 $. Auch die Terminkontrakte auf S&P 500 und Nasdaq sowie die Börsen in Asien gaben nach.",
-   "Die US-Börsen öffnen heute um 15:30 Uhr zum ersten Mal seit Heiligabend. Coinbase wird damit erstmals regulär nach dem Angriff gehandelt, dessen Schaden Datenanalysten auf 80 bis 86 Mio. $ schätzen.",
-   "Termine: Mittwoch 15:45 Uhr Chicago-Einkaufsmanagerindex und 20 Uhr Fed-Protokoll, Donnerstag 14:30 Uhr Erstanträge auf Arbeitslosenhilfe. Freitag ist die US-Börse geschlossen."
-  ],
+  "asof": "2026-12-29T07:47:16+01:00",
   "note": "Automatisch aktualisiert von Claude.",
+  "fx": 1.0665,
   "prices": {
    "BTC": {
-    "c": -2.2,
-    "p": 48218
-   },
-   "COIN": {
-    "c": 3.55,
-    "p": 101.72
+    "p": 49114,
+    "c": 1.6
    },
    "ETH": {
-    "c": -2.3,
-    "p": 1545.11
-   },
-   "GOOGL": {
-    "c": 1.21,
-    "p": 292.91
-   },
-   "HOOD": {
-    "c": 1.16,
-    "p": 76.64
-   },
-   "IONQ": {
-    "c": -0.61,
-    "p": 31.02
-   },
-   "LINK": {
-    "c": -1.9,
-    "p": 7.63
-   },
-   "NKE": {
-    "c": 0.85,
-    "p": 33.29
-   },
-   "NVDA": {
-    "c": 0.72,
-    "p": 141.83
-   },
-   "ONDO": {
-    "c": -2.9,
-    "p": 0.1485
-   },
-   "RGTI": {
-    "c": 1.13,
-    "p": 10.78
+    "p": 1577.14,
+    "c": 1.5
    },
    "SOL": {
-    "c": -1.9,
-    "p": 58.92
+    "p": 60.15,
+    "c": 1.86
+   },
+   "LINK": {
+    "p": 7.69,
+    "c": 1.13
+   },
+   "ONDO": {
+    "p": 0.149,
+    "c": 0.35
    },
    "SPX": {
-    "c": 0.71,
-    "p": 7430.93
+    "p": 7418.97,
+    "c": -0.16
+   },
+   "NVDA": {
+    "p": 141.85,
+    "c": 0.01
+   },
+   "IONQ": {
+    "p": 29.57,
+    "c": -4.67
+   },
+   "GOOGL": {
+    "p": 290.16,
+    "c": -0.94
+   },
+   "RGTI": {
+    "p": 10.23,
+    "c": -5.1
+   },
+   "NKE": {
+    "p": 33.69,
+    "c": 1.2
+   },
+   "HOOD": {
+    "p": 73.83,
+    "c": -3.67
+   },
+   "COIN": {
+    "p": 98.08,
+    "c": -3.58
    }
   },
   "ranges": {
@@ -98,7 +86,19 @@
     "hi": 28.06,
     "lo": 6.87
    }
-  }
+  },
+  "news": [
+   "Die USA haben gestern Militärziele in Havanna angegriffen, Kuba brach daraufhin die Beziehungen ab. Trump hält weitere Schläge offen. Die Märkte blieben gelassen: Der S&P 500 verlor 0,2 %, die Börsen in Asien legten heute früh zu.",
+   "IonQ steigt vor Handelsbeginn am 4. Januar in den S&P MidCap 400 auf. Nach einem Minus von 4,7 % im regulären Handel sprang die Aktie im Nachthandel um rund 6 % auf etwa 31,37 $.",
+   "Coinbase verlor am ersten Handelstag nach dem Angriff 3,6 %. Bitcoin erholte sich dagegen auf rund 49 100 $, gestützt von etwa 148 Mio. $ Zuflüssen in die US-Bitcoin-ETFs am Montag.",
+   "Termine: Heute 15 Uhr US-Hauspreise (Case-Shiller), Mittwoch 20 Uhr Fed-Protokoll, Donnerstag 14:30 Uhr Erstanträge auf Arbeitslosenhilfe. Freitag ist die US-Börse geschlossen."
+  ],
+  "analysis": [
+   "Limits: Nike eröffnete gestern mit 32,92 $ unter deiner Stufe 1 (33 $), schloss aber bei 33,69 $ und damit wieder 2 % darüber. Falls du dort eine Order liegen hattest, prüfe, ob sie ausgeführt wurde. Alphabet fehlen nur noch 1,8 % bis 285 $.",
+   "Quanten: Bei IonQ fehlten zum Schlusskurs 8,7 % bis 27 $, bei Rigetti 7,1 % bis 9,50 $. Der Nachtsprung bei IonQ vergrößert den Abstand wieder, ein Hinterherkaufen sieht dein Plan nicht vor.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 26 %, bis zur nicht aufgeladenen Stufe 31 000 $ rund 37 %. Nachladen bei Bitvavo ist nicht nötig, und Coinbase bleibt laut Plan gesperrt, solange BTC über 35 000 $ steht.",
+   "Im Blick: Nvidia steht 6,9 % über deiner Stufe 132 $, die Bedingung „sauberer 10-Q“ sehe ich wegen der gemeldeten Kontrollschwächen weiter nicht erfüllt. Kuba, das Fed-Protokoll und der dünne Handel können bis Jahresende Ausschläge bringen."
+  ]
  },
  "history": {
   "days": [
@@ -453,6 +453,24 @@
      "RGTI": 10.78,
      "SOL": 58.92,
      "SPX": 7430.93
+    }
+   },
+   {
+    "d": "2026-12-29",
+    "p": {
+     "BTC": 49114,
+     "ETH": 1577.14,
+     "SOL": 60.15,
+     "LINK": 7.69,
+     "ONDO": 0.149,
+     "SPX": 7418.97,
+     "NVDA": 141.85,
+     "IONQ": 29.57,
+     "GOOGL": 290.16,
+     "RGTI": 10.23,
+     "NKE": 33.69,
+     "HOOD": 73.83,
+     "COIN": 98.08
     }
    }
   ]
