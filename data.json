@@ -1,60 +1,60 @@
 {
  "briefing": {
-  "asof": "2026-12-29T07:47:16+01:00",
+  "asof": "2026-12-30T07:47:38+01:00",
   "note": "Automatisch aktualisiert von Claude.",
-  "fx": 1.0665,
+  "fx": 1.0631,
   "prices": {
    "BTC": {
-    "p": 49114,
-    "c": 1.6
+    "p": 48663,
+    "c": -0.91
    },
    "ETH": {
-    "p": 1577.14,
-    "c": 1.5
+    "p": 1571.64,
+    "c": -0.35
    },
    "SOL": {
-    "p": 60.15,
-    "c": 1.86
+    "p": 59.11,
+    "c": -1.75
    },
    "LINK": {
-    "p": 7.69,
-    "c": 1.13
+    "p": 7.49,
+    "c": -2.8
    },
    "ONDO": {
-    "p": 0.149,
-    "c": 0.35
+    "p": 0.1464,
+    "c": -2.4
    },
    "SPX": {
-    "p": 7418.97,
-    "c": -0.16
+    "p": 7393.4,
+    "c": -0.34
    },
    "NVDA": {
-    "p": 141.85,
-    "c": 0.01
+    "p": 140.11,
+    "c": -1.23
    },
    "IONQ": {
-    "p": 29.57,
-    "c": -4.67
+    "p": 32.05,
+    "c": 8.39
    },
    "GOOGL": {
-    "p": 290.16,
-    "c": -0.94
+    "p": 285.55,
+    "c": -1.59
    },
    "RGTI": {
-    "p": 10.23,
-    "c": -5.1
+    "p": 10.56,
+    "c": 3.23
    },
    "NKE": {
-    "p": 33.69,
-    "c": 1.2
+    "p": 33.4,
+    "c": -0.86
    },
    "HOOD": {
-    "p": 73.83,
-    "c": -3.67
+    "p": 72.07,
+    "c": -2.38
    },
    "COIN": {
-    "p": 98.08,
-    "c": -3.58
+    "p": 96.4,
+    "c": -1.71
    }
   },
   "ranges": {
@@ -88,16 +88,16 @@
    }
   },
   "news": [
-   "Die USA haben gestern Militärziele in Havanna angegriffen, Kuba brach daraufhin die Beziehungen ab. Trump hält weitere Schläge offen. Die Märkte blieben gelassen: Der S&P 500 verlor 0,2 %, die Börsen in Asien legten heute früh zu.",
-   "IonQ steigt vor Handelsbeginn am 4. Januar in den S&P MidCap 400 auf. Nach einem Minus von 4,7 % im regulären Handel sprang die Aktie im Nachthandel um rund 6 % auf etwa 31,37 $.",
-   "Coinbase verlor am ersten Handelstag nach dem Angriff 3,6 %. Bitcoin erholte sich dagegen auf rund 49 100 $, gestützt von etwa 148 Mio. $ Zuflüssen in die US-Bitcoin-ETFs am Montag.",
-   "Termine: Heute 15 Uhr US-Hauspreise (Case-Shiller), Mittwoch 20 Uhr Fed-Protokoll, Donnerstag 14:30 Uhr Erstanträge auf Arbeitslosenhilfe. Freitag ist die US-Börse geschlossen."
+   "Alphabet verlor gestern 1,6 %: Ein Angreifer hat am 24. und 25. Dezember Code von zwei Gemini-4-Modellen kopiert. Laut Google gibt es keine Hinweise, dass Kunden-, Nutzer- oder Trainingsdaten betroffen sind.",
+   "Der S&P 500 gab 0,3 % nach, die Rendite zehnjähriger US-Anleihen stieg zeitweise auf 5,1 %. IonQ gewann vor dem Aufstieg in den S&P MidCap 400 am 4. Januar 8,4 %, Rigetti nach der Abnahme eines Quantenrechners in Indien 3,2 %.",
+   "Eine US-Richterin hat die Zulassung von Dauer-Terminkontrakten auf Einzelaktien gestoppt, auch bei Coinbase. Die Aktie fiel um 1,7 %. Bitcoin rutschte zeitweise unter 48 000 $ und steht wieder bei rund 48 700 $, die US-Bitcoin-ETFs hatten gestern 12,6 Mio. $ Abflüsse.",
+   "Termine: Heute 20 Uhr Fed-Protokoll, Donnerstag 14:30 Uhr Erstanträge auf Arbeitslosenhilfe. Freitag ist die US-Börse geschlossen, und das US-Gesetz zu KI-Chip-Exporten nach China soll in Kraft treten."
   ],
   "analysis": [
-   "Limits: Nike eröffnete gestern mit 32,92 $ unter deiner Stufe 1 (33 $), schloss aber bei 33,69 $ und damit wieder 2 % darüber. Falls du dort eine Order liegen hattest, prüfe, ob sie ausgeführt wurde. Alphabet fehlen nur noch 1,8 % bis 285 $.",
-   "Quanten: Bei IonQ fehlten zum Schlusskurs 8,7 % bis 27 $, bei Rigetti 7,1 % bis 9,50 $. Der Nachtsprung bei IonQ vergrößert den Abstand wieder, ein Hinterherkaufen sieht dein Plan nicht vor.",
-   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen rund 26 %, bis zur nicht aufgeladenen Stufe 31 000 $ rund 37 %. Nachladen bei Bitvavo ist nicht nötig, und Coinbase bleibt laut Plan gesperrt, solange BTC über 35 000 $ steht.",
-   "Im Blick: Nvidia steht 6,9 % über deiner Stufe 132 $, die Bedingung „sauberer 10-Q“ sehe ich wegen der gemeldeten Kontrollschwächen weiter nicht erfüllt. Kuba, das Fed-Protokoll und der dünne Handel können bis Jahresende Ausschläge bringen."
+   "Limit erreicht: Alphabet fiel gestern im Tief auf 284,55 $ und damit knapp unter deine Stufe 1 (285 $), Schlusskurs 285,55 $. Falls du dort eine Order liegen hattest, prüfe, ob sie ausgeführt wurde. Die Stufe war schon Mitte Dezember unterschritten, ein zweiter Kauf auf derselben Stufe ist im Plan nicht vorgesehen. Stufe 2 (268 $) liegt 6,1 % tiefer.",
+   "Fast erreicht: Nike schloss bei 33,40 $, bis Stufe 1 (33 $) fehlen nur 1,2 %. Nvidia liegt 5,8 % über deiner Stufe 132 $, die Bedingung „sauberer 10-Q“ sehe ich wegen der gemeldeten Kontrollschwächen weiter nicht erfüllt.",
+   "Quanten: IonQ müsste nach dem Sprung wieder 15,8 % fallen, um 27 $ zu erreichen, Rigetti 10,0 % bis 9,50 $. Hinterherkaufen sieht dein Plan nicht vor.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen 25 %, bis zur nicht aufgeladenen Stufe 31 000 $ rund 36 %. Nachladen bei Bitvavo ist nicht nötig, Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht. Das Fed-Protokoll heute Abend kann bei dünnem Handel Ausschläge bringen."
   ]
  },
  "history": {
@@ -471,6 +471,24 @@
      "NKE": 33.69,
      "HOOD": 73.83,
      "COIN": 98.08
+    }
+   },
+   {
+    "d": "2026-12-30",
+    "p": {
+     "BTC": 48663,
+     "ETH": 1571.64,
+     "SOL": 59.11,
+     "LINK": 7.49,
+     "ONDO": 0.1464,
+     "SPX": 7393.4,
+     "NVDA": 140.11,
+     "IONQ": 32.05,
+     "GOOGL": 285.55,
+     "RGTI": 10.56,
+     "NKE": 33.4,
+     "HOOD": 72.07,
+     "COIN": 96.4
     }
    }
   ]
