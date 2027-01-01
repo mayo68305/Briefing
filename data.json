@@ -1,60 +1,60 @@
 {
  "briefing": {
-  "asof": "2026-12-31T07:47:08+01:00",
+  "asof": "2027-01-01T07:50:00+01:00",
   "note": "Automatisch aktualisiert von Claude.",
-  "fx": 1.059,
+  "fx": 1.0545,
   "prices": {
    "BTC": {
-    "p": 51151,
-    "c": 5.38
+    "p": 49110,
+    "c": -3.98
    },
    "ETH": {
-    "p": 1648.09,
-    "c": 4.96
+    "p": 1592.1,
+    "c": -3.31
    },
    "SOL": {
-    "p": 61.33,
-    "c": 2.26
+    "p": 59.82,
+    "c": -2.1
    },
    "LINK": {
-    "p": 7.82,
-    "c": 5.02
+    "p": 7.38,
+    "c": -5.35
    },
    "ONDO": {
-    "p": 0.145,
-    "c": 0.4
+    "p": 0.1385,
+    "c": -5.63
    },
    "SPX": {
-    "p": 7331.44,
-    "c": -0.84
+    "p": 7265.61,
+    "c": -0.9
    },
    "NVDA": {
-    "p": 136.67,
-    "c": -2.46
+    "p": 134.85,
+    "c": -1.33
    },
    "IONQ": {
-    "p": 33.92,
-    "c": 5.83
+    "p": 32.49,
+    "c": -4.22
    },
    "GOOGL": {
-    "p": 282.05,
-    "c": -1.23
+    "p": 281.25,
+    "c": -0.28
    },
    "RGTI": {
-    "p": 10.47,
-    "c": -0.85
+    "p": 9.9,
+    "c": -5.44
    },
    "NKE": {
-    "p": 32.43,
-    "c": -2.95
+    "p": 32.44,
+    "c": -0.09
    },
    "HOOD": {
-    "p": 70.28,
-    "c": -2.48
+    "p": 69.96,
+    "c": -0.46
    },
    "COIN": {
-    "p": 93.3,
-    "c": -3.22
+    "p": 94.46,
+    "c": 1.24
    }
   },
   "ranges": {
@@ -88,16 +88,16 @@
    }
   },
   "news": [
-   "Bitcoin sprang über Nacht über 50 000 $ und erreichte in der Spitze rund 51 700 $. Auslöser waren eine Annäherung der Entwickler beim Schutz vor Quantencomputern, aufgelöste Short-Wetten von rund 350 Mio. $ und wieder Zuflüsse in die US-Bitcoin-ETFs (rund 53 Mio. $).",
-   "Das Fed-Protokoll fiel streng aus: Fast alle Mitglieder halten weitere Zinserhöhungen für wahrscheinlich, der Markt sieht rund 85 % Chance auf einen Schritt im Januar. Der S&P 500 verlor 0,8 % und fiel den dritten Tag in Folge.",
-   "Nike gab 3,0 % nach, Nvidia 2,5 %, Alphabet 1,2 %. Gegen den Trend stieg IonQ um 5,8 % vor der Aufnahme in den S&P MidCap 400 am Montag. Das Netzwerk Bittensor stoppte nach einem Diebstahl von rund 37 bis 39 Mio. $ zeitweise, deine Coins sind nicht direkt betroffen.",
-   "Termine: Heute 14:30 Uhr Erstanträge auf Arbeitslosenhilfe, letzter US-Handelstag des Jahres. Morgen ist die US-Börse zu, und das US-Gesetz zu KI-Chip-Exporten nach China soll in Kraft treten. Am 8. Januar folgt der US-Arbeitsmarktbericht."
+   "Bitcoin gab den Sprung über 50 000 $ fast ganz wieder ab und steht bei rund 49 100 $ (−4,0 %). Als Auslöser gelten die Sorge vor neuen US-Angriffen auf den Iran und aufgelöste Long-Wetten. Trump sagte am Abend, es stehe „nichts unmittelbar“ bevor.",
+   "Der S&P 500 fiel zum Jahresende um 0,9 % auf 7 266 Punkte, den vierten Tag in Folge. Für 2026 bleibt ein Plus von rund 6 %. Öl sprang um 6 bis 7 %, und der Markt sieht rund 87 % Chance auf eine Zinserhöhung im Januar.",
+   "Nvidia verlor 1,3 %. Belastend wirkten Ermittlungen in Singapur zu umgeleiteten Chips, und heute soll das US-Gesetz zu KI-Chip-Exporten nach China in Kraft treten. Rigetti fiel um 5,4 %, IonQ um 4,2 %. Google hatte am Dienstag gemeldet, dass Code zu zwei Gemini-Modellen gestohlen wurde.",
+   "Termine: Heute ist die US-Börse zu, weiter geht es am Montag, dann rückt IonQ in den S&P MidCap 400 auf. Am Dienstag folgt der ISM-Index der Industrie, am Freitag, 8. Januar, um 14:30 Uhr der US-Arbeitsmarktbericht."
   ],
   "analysis": [
-   "Limits erreicht: Nike schloss bei 32,43 $ und damit 1,7 % unter Stufe 1 (33 $), die Zahlen vom 17. Dezember liegen vor. Alphabet steht mit 282,05 $ rund 1 % unter Stufe 1 (285 $). Beide Stufen waren schon im Dezember unterschritten: Prüfe, ob Orders ausgeführt wurden, ein zweiter Kauf auf derselben Stufe ist im Plan nicht vorgesehen. Die nächsten Stufen sind 30 $ bei Nike (7,5 % tiefer) und 268 $ bei Alphabet (5,0 % tiefer).",
-   "Fast erreicht: Nvidia fehlen noch 3,4 % bis 132 $. Der 10-Q ist seit dem 9. Dezember eingereicht, meldet aber zwei nicht behobene Kontrollschwächen. Die Bedingung „sauber“ sehe ich deshalb weiter nicht erfüllt.",
-   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen jetzt 28,6 %, bis zur nicht aufgeladenen Stufe 31 000 $ rund 39 %. Nachladen bei Bitvavo ist nicht nötig, Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht. Der Sprung kam zum großen Teil aus Zwangskäufen bei dünnem Handel, Hinterherkaufen sieht dein Plan nicht vor.",
-   "Im Blick: Rigetti fehlen 9,3 % bis 9,50 $, Robinhood 11,8 % bis 62 $ und IonQ 20,4 % bis 27 $. Der S&P 500 liegt 4,5 % über deiner Nachkaufmarke von 7 000 Punkten."
+   "Limits erreicht: Nike (32,44 $) liegt 1,7 % unter Stufe 1 (33 $), Alphabet (281,25 $) 1,3 % unter Stufe 1 (285 $). Beide Stufen waren schon im Dezember unterschritten. Im Portfolio ist noch kein Kauf eingetragen: Prüfe, ob Orders ausgeführt wurden. Die nächsten Stufen sind 30 $ bei Nike (7,5 % tiefer) und 268 $ bei Alphabet (4,7 % tiefer).",
+   "Fast erreicht: Nvidia fehlen noch 2,1 % bis 132 $, Rigetti 4,0 % bis 9,50 $. Bei Nvidia sehe ich die Bedingung „sauberer 10-Q“ wegen der gemeldeten Kontrollschwächen weiter nicht erfüllt. Für Rigetti nennt dein Plan keine Zusatzbedingung.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen 25,7 %, bis zur nicht aufgeladenen Stufe 31 000 $ 36,9 %. Nachladen bei Bitvavo ist nicht nötig, Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht.",
+   "Im Blick: Robinhood fehlen 11,4 % bis 62 $, IonQ 16,9 % bis 27 $. Der S&P 500 muss noch 3,7 % bis zu deiner Nachkaufmarke von 7 000 Punkten fallen. Heute gibt es an der US-Börse nichts zu tun, bis Montag bleibt Zeit, die Orders in Ruhe zu prüfen."
   ]
  },
  "history": {
@@ -507,6 +507,24 @@
      "NKE": 32.43,
      "HOOD": 70.28,
      "COIN": 93.3
+    }
+   },
+   {
+    "d": "2027-01-01",
+    "p": {
+     "BTC": 49110,
+     "ETH": 1592.1,
+     "SOL": 59.82,
+     "LINK": 7.38,
+     "ONDO": 0.1385,
+     "SPX": 7265.61,
+     "NVDA": 134.85,
+     "IONQ": 32.49,
+     "GOOGL": 281.25,
+     "RGTI": 9.9,
+     "NKE": 32.44,
+     "HOOD": 69.96,
+     "COIN": 94.46
     }
    }
   ]
