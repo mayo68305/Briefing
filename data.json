@@ -1,28 +1,28 @@
 {
  "briefing": {
-  "asof": "2027-01-01T07:50:00+01:00",
+  "asof": "2027-01-02T08:50:00+01:00",
   "note": "Automatisch aktualisiert von Claude.",
   "fx": 1.0545,
   "prices": {
    "BTC": {
-    "p": 49110,
-    "c": -3.98
+    "p": 46846,
+    "c": -5.12
    },
    "ETH": {
-    "p": 1592.1,
-    "c": -3.31
+    "p": 1524,
+    "c": -4.64
    },
    "SOL": {
-    "p": 59.82,
-    "c": -2.1
+    "p": 57.37,
+    "c": -4.59
    },
    "LINK": {
-    "p": 7.38,
-    "c": -5.35
+    "p": 7.07,
+    "c": -4.79
    },
    "ONDO": {
-    "p": 0.1385,
-    "c": -5.63
+    "p": 0.1285,
+    "c": -7.11
    },
    "SPX": {
     "p": 7265.61,
@@ -88,16 +88,16 @@
    }
   },
   "news": [
-   "Bitcoin gab den Sprung über 50 000 $ fast ganz wieder ab und steht bei rund 49 100 $ (−4,0 %). Als Auslöser gelten die Sorge vor neuen US-Angriffen auf den Iran und aufgelöste Long-Wetten. Trump sagte am Abend, es stehe „nichts unmittelbar“ bevor.",
-   "Der S&P 500 fiel zum Jahresende um 0,9 % auf 7 266 Punkte, den vierten Tag in Folge. Für 2026 bleibt ein Plus von rund 6 %. Öl sprang um 6 bis 7 %, und der Markt sieht rund 87 % Chance auf eine Zinserhöhung im Januar.",
-   "Nvidia verlor 1,3 %. Belastend wirkten Ermittlungen in Singapur zu umgeleiteten Chips, und heute soll das US-Gesetz zu KI-Chip-Exporten nach China in Kraft treten. Rigetti fiel um 5,4 %, IonQ um 4,2 %. Google hatte am Dienstag gemeldet, dass Code zu zwei Gemini-Modellen gestohlen wurde.",
-   "Termine: Heute ist die US-Börse zu, weiter geht es am Montag, dann rückt IonQ in den S&P MidCap 400 auf. Am Dienstag folgt der ISM-Index der Industrie, am Freitag, 8. Januar, um 14:30 Uhr der US-Arbeitsmarktbericht."
+   "In der Nacht haben die USA und Israel den Iran erneut angegriffen, Trump hat das bestätigt. Der Iran antwortet mit Raketen auf Israel und Ziele in den Golfstaaten. Ob der oberste Führer Modschtaba Chamenei getötet wurde, ist nicht bestätigt.",
+   "Bitcoin fiel deshalb auf rund 46 850 $ (−5,1 %), das Nachttief lag bei etwa 46 350 $. Ethereum und Solana verloren je 4,6 %, Ondo 7,1 %. Binnen 24 Stunden wurden Krypto-Wetten über rund 516 Mio. $ zwangsweise aufgelöst, 87 % davon auf steigende Kurse.",
+   "Öl: Brent schloss am Donnerstag bei 90,33 $ (+7,1 %), also noch vor den Angriffen. Im Wochenendhandel von IG stieg US-Öl um weitere knapp 8 %. Die US-Börse hat noch nicht reagiert, alle Aktienkurse hier sind vom 31. Dezember.",
+   "Termine: Montag öffnet die US-Börse wieder, und IonQ rückt in den S&P MidCap 400 auf. Dienstag um 16 Uhr folgt der ISM-Index der Industrie, Freitag um 14:30 Uhr der US-Arbeitsmarktbericht. Das US-Gesetz zu KI-Chip-Exporten nach China gilt seit gestern."
   ],
   "analysis": [
-   "Limits erreicht: Nike (32,44 $) liegt 1,7 % unter Stufe 1 (33 $), Alphabet (281,25 $) 1,3 % unter Stufe 1 (285 $). Beide Stufen waren schon im Dezember unterschritten. Im Portfolio ist noch kein Kauf eingetragen: Prüfe, ob Orders ausgeführt wurden. Die nächsten Stufen sind 30 $ bei Nike (7,5 % tiefer) und 268 $ bei Alphabet (4,7 % tiefer).",
-   "Fast erreicht: Nvidia fehlen noch 2,1 % bis 132 $, Rigetti 4,0 % bis 9,50 $. Bei Nvidia sehe ich die Bedingung „sauberer 10-Q“ wegen der gemeldeten Kontrollschwächen weiter nicht erfüllt. Für Rigetti nennt dein Plan keine Zusatzbedingung.",
-   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen 25,7 %, bis zur nicht aufgeladenen Stufe 31 000 $ 36,9 %. Nachladen bei Bitvavo ist nicht nötig, Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht.",
-   "Im Blick: Robinhood fehlen 11,4 % bis 62 $, IonQ 16,9 % bis 27 $. Der S&P 500 muss noch 3,7 % bis zu deiner Nachkaufmarke von 7 000 Punkten fallen. Heute gibt es an der US-Börse nichts zu tun, bis Montag bleibt Zeit, die Orders in Ruhe zu prüfen."
+   "Stimmung: Die neuen Angriffe auf den Iran sind ein grundlegendes Ereignis, und die Aktienkurse enthalten es noch nicht. Am Montag sind größere Kurssprünge zur Eröffnung möglich. Teureres Öl kann zudem die Inflation und damit die Zinssorgen verstärken.",
+   "Bitcoin: Bis zur ersten Stufe 36 500 $ fehlen noch 22,1 %, bis zur nicht aufgeladenen Stufe 31 000 $ 33,8 %. Nachladen bei Bitvavo ist nicht nötig. Coinbase bleibt gesperrt, solange BTC über 35 000 $ steht.",
+   "Limits erreicht: Nike (32,44 $) liegt unter Stufe 1 (33 $), Alphabet (281,25 $) unter Stufe 1 (285 $). Im Portfolio ist noch kein Kauf eingetragen, prüfe also vor Montag, welche Orders offen oder ausgeführt sind. Eine offene Limit-Order kann bei einem Kurssprung auch unter deinem Limit ausgeführt werden.",
+   "Im Blick: Fast erreicht sind Nvidia (noch 2,1 % bis 132 $) und Rigetti (noch 4,0 % bis 9,50 $). Bei Nvidia sehe ich die Bedingung „sauberer 10-Q“ weiter nicht erfüllt. Dem S&P 500 fehlen 3,7 % bis zu deiner Nachkaufmarke 7 000. Dein Grundsatz passt heute besonders: nichts überstürzen."
   ]
  },
  "history": {
@@ -525,6 +525,24 @@
      "NKE": 32.44,
      "HOOD": 69.96,
      "COIN": 94.46
+    }
+   },
+   {
+    "d": "2027-01-02",
+    "p": {
+     "BTC": 46846,
+     "COIN": 94.46,
+     "ETH": 1524,
+     "GOOGL": 281.25,
+     "HOOD": 69.96,
+     "IONQ": 32.49,
+     "LINK": 7.07,
+     "NKE": 32.44,
+     "NVDA": 134.85,
+     "ONDO": 0.1285,
+     "RGTI": 9.9,
+     "SOL": 57.37,
+     "SPX": 7265.61
     }
    }
   ]
